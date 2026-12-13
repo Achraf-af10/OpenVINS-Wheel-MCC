@@ -1,0 +1,650 @@
+[0.081s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.081s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7c0cfe7876d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7c0cfe9408e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7c0cfe9408e0>>, mixin_verb=('build',))
+[0.194s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.195s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[0.195s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastdds.meta'
+[0.195s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.195s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/ros2_ws/src/OpenVINS-Wheel-MCC'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['python_setup_py']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extensions ['python_setup_py']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/euroc_mav) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/kaist_vio) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_aruco) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_ironsides) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_plane) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extension 'cmake'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extensions ['python_setup_py']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rpng_sim) by extension 'python_setup_py'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extension 'ros'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extension 'cmake'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extensions ['python_setup_py']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_d455) by extension 'python_setup_py'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extension 'ros'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extension 'cmake'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extensions ['python_setup_py']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/rs_t265) by extension 'python_setup_py'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extension 'ros'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extension 'cmake'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extensions ['python_setup_py']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/tum_vi) by extension 'python_setup_py'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extension 'ros'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extensions ['cmake', 'python']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extension 'ros'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extensions ['cmake', 'python']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_indoor_45) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extension 'ros'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extensions ['cmake', 'python']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extension 'ros'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extensions ['cmake', 'python']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/uzhfpv_outdoor_45) by extension 'python_setup_py'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extension 'ros'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extensions ['cmake', 'python']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extension 'cmake'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extension 'python'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zed2i) by extension 'python_setup_py'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extension 'ros'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extensions ['cmake', 'python']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extension 'cmake'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extension 'python'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(config/zedx) by extension 'python_setup_py'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ros'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['cmake', 'python']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'cmake'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python_setup_py'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extension 'ros'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extensions ['cmake', 'python']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extension 'cmake'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extension 'python'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extensions ['python_setup_py']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets) by extension 'python_setup_py'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extension 'ros'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extensions ['cmake', 'python']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extension 'cmake'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extension 'python'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extensions ['python_setup_py']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/css) by extension 'python_setup_py'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extension 'ros'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extensions ['cmake', 'python']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extension 'cmake'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extension 'python'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extensions ['python_setup_py']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(docs/assets/images) by extension 'python_setup_py'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(ov_core) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(ov_core) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(ov_core) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(ov_core) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(ov_core) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(ov_core) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(ov_core) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(ov_core) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(ov_core) by extension 'ros'
+[0.216s] DEBUG:colcon.colcon_core.package_identification:Package 'ov_core' with type 'ros.ament_cmake' and name 'ov_core_wheel'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(ov_data) by extensions ['ignore', 'ignore_ament_install']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(ov_data) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(ov_data) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(ov_data) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(ov_data) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(ov_data) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(ov_data) by extension 'colcon_meta'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(ov_data) by extensions ['ros']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(ov_data) by extension 'ros'
+[0.218s] DEBUG:colcon.colcon_core.package_identification:Package 'ov_data' with type 'ros.ament_cmake' and name 'ov_data_wheel'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(ov_eval) by extensions ['ignore', 'ignore_ament_install']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(ov_eval) by extension 'ignore'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(ov_eval) by extension 'ignore_ament_install'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(ov_eval) by extensions ['colcon_pkg']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(ov_eval) by extension 'colcon_pkg'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(ov_eval) by extensions ['colcon_meta']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(ov_eval) by extension 'colcon_meta'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(ov_eval) by extensions ['ros']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(ov_eval) by extension 'ros'
+[0.226s] DEBUG:colcon.colcon_core.package_identification:Package 'ov_eval' with type 'ros.ament_cmake' and name 'ov_eval_wheel'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(ov_init) by extensions ['ignore', 'ignore_ament_install']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(ov_init) by extension 'ignore'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(ov_init) by extension 'ignore_ament_install'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(ov_init) by extensions ['colcon_pkg']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(ov_init) by extension 'colcon_pkg'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(ov_init) by extensions ['colcon_meta']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(ov_init) by extension 'colcon_meta'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(ov_init) by extensions ['ros']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(ov_init) by extension 'ros'
+[0.230s] DEBUG:colcon.colcon_core.package_identification:Package 'ov_init' with type 'ros.ament_cmake' and name 'ov_init_wheel'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(ov_msckf) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(ov_msckf) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(ov_msckf) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(ov_msckf) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(ov_msckf) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(ov_msckf) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(ov_msckf) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(ov_msckf) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(ov_msckf) by extension 'ros'
+[0.240s] DEBUG:colcon.colcon_core.package_identification:Package 'ov_msckf' with type 'ros.ament_cmake' and name 'ov_msckf_wheel'
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'ov_core_wheel' build argument 'cmake_args' from command line to 'None'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'ov_core_wheel' build argument 'cmake_target' from command line to 'None'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'ov_core_wheel' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'ov_core_wheel' build argument 'cmake_clean_cache' from command line to 'False'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'ov_core_wheel' build argument 'cmake_clean_first' from command line to 'False'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'ov_core_wheel' build argument 'cmake_force_configure' from command line to 'False'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'ov_core_wheel' build argument 'ament_cmake_args' from command line to 'None'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'ov_core_wheel' build argument 'catkin_cmake_args' from command line to 'None'
+[0.254s] Level 5:colcon.colcon_core.verb:set package 'ov_core_wheel' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.254s] DEBUG:colcon.colcon_core.verb:Building package 'ov_core_wheel' with the following arguments: {'ament_cmake_args': None, 'build_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel', 'merge_install': False, 'path': '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core', 'symlink_install': False, 'test_result_base': None}
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_data_wheel' build argument 'cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_data_wheel' build argument 'cmake_target' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_data_wheel' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_data_wheel' build argument 'cmake_clean_cache' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_data_wheel' build argument 'cmake_clean_first' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_data_wheel' build argument 'cmake_force_configure' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_data_wheel' build argument 'ament_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_data_wheel' build argument 'catkin_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_data_wheel' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.255s] DEBUG:colcon.colcon_core.verb:Building package 'ov_data_wheel' with the following arguments: {'ament_cmake_args': None, 'build_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel', 'merge_install': False, 'path': '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_data', 'symlink_install': False, 'test_result_base': None}
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_eval_wheel' build argument 'cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_eval_wheel' build argument 'cmake_target' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_eval_wheel' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_eval_wheel' build argument 'cmake_clean_cache' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_eval_wheel' build argument 'cmake_clean_first' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_eval_wheel' build argument 'cmake_force_configure' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_eval_wheel' build argument 'ament_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_eval_wheel' build argument 'catkin_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_eval_wheel' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.255s] DEBUG:colcon.colcon_core.verb:Building package 'ov_eval_wheel' with the following arguments: {'ament_cmake_args': None, 'build_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel', 'merge_install': False, 'path': '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_eval', 'symlink_install': False, 'test_result_base': None}
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_init_wheel' build argument 'cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_init_wheel' build argument 'cmake_target' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_init_wheel' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_init_wheel' build argument 'cmake_clean_cache' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_init_wheel' build argument 'cmake_clean_first' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_init_wheel' build argument 'cmake_force_configure' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_init_wheel' build argument 'ament_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_init_wheel' build argument 'catkin_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_init_wheel' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.255s] DEBUG:colcon.colcon_core.verb:Building package 'ov_init_wheel' with the following arguments: {'ament_cmake_args': None, 'build_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel', 'merge_install': False, 'path': '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_init', 'symlink_install': False, 'test_result_base': None}
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_msckf_wheel' build argument 'cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_msckf_wheel' build argument 'cmake_target' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_msckf_wheel' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_msckf_wheel' build argument 'cmake_clean_cache' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_msckf_wheel' build argument 'cmake_clean_first' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_msckf_wheel' build argument 'cmake_force_configure' from command line to 'False'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_msckf_wheel' build argument 'ament_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_msckf_wheel' build argument 'catkin_cmake_args' from command line to 'None'
+[0.255s] Level 5:colcon.colcon_core.verb:set package 'ov_msckf_wheel' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.255s] DEBUG:colcon.colcon_core.verb:Building package 'ov_msckf_wheel' with the following arguments: {'ament_cmake_args': None, 'build_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_msckf_wheel', 'merge_install': False, 'path': '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf', 'symlink_install': False, 'test_result_base': None}
+[0.256s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.256s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.256s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core' with build type 'ament_cmake'
+[0.256s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core'
+[0.259s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.259s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.259s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.262s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_data' with build type 'ament_cmake'
+[0.262s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_data'
+[0.262s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.262s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.268s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_core -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel
+[0.271s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_data -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel
+[0.735s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_data -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel
+[0.737s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel -- -j20 -l20
+[0.765s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel -- -j20 -l20
+[0.772s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel
+[0.778s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ov_data_wheel)
+[0.778s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel
+[0.782s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel' for CMake module files
+[0.783s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel' for CMake config files
+[0.783s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_data_wheel', 'cmake_prefix_path')
+[0.783s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/hook/cmake_prefix_path.ps1'
+[0.784s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/hook/cmake_prefix_path.dsv'
+[0.784s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/hook/cmake_prefix_path.sh'
+[0.785s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/bin'
+[0.785s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/lib/pkgconfig/ov_data_wheel.pc'
+[0.786s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/lib/python3.10/site-packages'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/bin'
+[0.787s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.ps1'
+[0.787s] INFO:colcon.colcon_core.shell:Creating package descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.dsv'
+[0.788s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.sh'
+[0.788s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.bash'
+[0.789s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.zsh'
+[0.789s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/colcon-core/packages/ov_data_wheel)
+[0.790s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ov_data_wheel)
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel' for CMake module files
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel' for CMake config files
+[0.790s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_data_wheel', 'cmake_prefix_path')
+[0.790s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/hook/cmake_prefix_path.ps1'
+[0.791s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/hook/cmake_prefix_path.dsv'
+[0.791s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/hook/cmake_prefix_path.sh'
+[0.791s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/bin'
+[0.791s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/lib/pkgconfig/ov_data_wheel.pc'
+[0.791s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/lib/python3.10/site-packages'
+[0.791s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/bin'
+[0.792s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.ps1'
+[0.792s] INFO:colcon.colcon_core.shell:Creating package descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.dsv'
+[0.792s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.sh'
+[0.792s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.bash'
+[0.792s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.zsh'
+[0.793s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/colcon-core/packages/ov_data_wheel)
+[1.105s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_core -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel
+[1.106s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel -- -j20 -l20
+[49.960s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel -- -j20 -l20
+[49.960s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel
+[50.024s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ov_core_wheel)
+[50.024s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel' for CMake module files
+[50.024s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel
+[50.025s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel' for CMake config files
+[50.025s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_core_wheel', 'cmake_prefix_path')
+[50.025s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/cmake_prefix_path.ps1'
+[50.026s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/cmake_prefix_path.dsv'
+[50.026s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/cmake_prefix_path.sh'
+[50.027s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib'
+[50.027s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_core_wheel', 'ld_library_path_lib')
+[50.027s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/ld_library_path_lib.ps1'
+[50.027s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/ld_library_path_lib.dsv'
+[50.027s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/ld_library_path_lib.sh'
+[50.028s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/bin'
+[50.028s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/pkgconfig/ov_core_wheel.pc'
+[50.028s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/python3.10/site-packages'
+[50.028s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/bin'
+[50.029s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.ps1'
+[50.029s] INFO:colcon.colcon_core.shell:Creating package descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.dsv'
+[50.029s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.sh'
+[50.030s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.bash'
+[50.030s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.zsh'
+[50.030s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/colcon-core/packages/ov_core_wheel)
+[50.030s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ov_core_wheel)
+[50.030s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel' for CMake module files
+[50.031s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel' for CMake config files
+[50.031s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_core_wheel', 'cmake_prefix_path')
+[50.031s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/cmake_prefix_path.ps1'
+[50.031s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/cmake_prefix_path.dsv'
+[50.031s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/cmake_prefix_path.sh'
+[50.031s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib'
+[50.031s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_core_wheel', 'ld_library_path_lib')
+[50.032s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/ld_library_path_lib.ps1'
+[50.032s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/ld_library_path_lib.dsv'
+[50.032s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/hook/ld_library_path_lib.sh'
+[50.032s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/bin'
+[50.032s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/pkgconfig/ov_core_wheel.pc'
+[50.032s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/python3.10/site-packages'
+[50.032s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/bin'
+[50.033s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.ps1'
+[50.033s] INFO:colcon.colcon_core.shell:Creating package descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.dsv'
+[50.033s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.sh'
+[50.033s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.bash'
+[50.033s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.zsh'
+[50.034s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/colcon-core/packages/ov_core_wheel)
+[50.034s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_init' with build type 'ament_cmake'
+[50.034s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_init'
+[50.034s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[50.034s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[50.037s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_eval' with build type 'ament_cmake'
+[50.037s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_eval'
+[50.037s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[50.037s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[50.041s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_init -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel
+[50.043s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_eval -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel
+[50.770s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel' returned '0': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_eval -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel
+[50.770s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel -- -j20 -l20
+[50.771s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel' returned '0': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_init -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel
+[50.772s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel -- -j20 -l20
+[75.857s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel' returned '0': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel -- -j20 -l20
+[75.876s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel
+[75.921s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ov_eval_wheel)
+[75.927s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel' for CMake module files
+[75.928s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel' returned '0': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel
+[75.928s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel' for CMake config files
+[75.930s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_eval_wheel', 'cmake_prefix_path')
+[75.931s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/cmake_prefix_path.ps1'
+[75.936s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/cmake_prefix_path.dsv'
+[75.938s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/cmake_prefix_path.sh'
+[75.940s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib'
+[75.940s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_eval_wheel', 'ld_library_path_lib')
+[75.941s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/ld_library_path_lib.ps1'
+[75.941s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/ld_library_path_lib.dsv'
+[75.942s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/ld_library_path_lib.sh'
+[75.942s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/bin'
+[75.942s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/pkgconfig/ov_eval_wheel.pc'
+[75.944s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/python3.10/site-packages'
+[75.944s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/bin'
+[75.944s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.ps1'
+[75.945s] INFO:colcon.colcon_core.shell:Creating package descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.dsv'
+[75.945s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.sh'
+[75.946s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.bash'
+[75.946s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.zsh'
+[75.946s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/colcon-core/packages/ov_eval_wheel)
+[75.947s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ov_eval_wheel)
+[75.948s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel' for CMake module files
+[75.948s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel' for CMake config files
+[75.948s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_eval_wheel', 'cmake_prefix_path')
+[75.948s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/cmake_prefix_path.ps1'
+[75.948s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/cmake_prefix_path.dsv'
+[75.949s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/cmake_prefix_path.sh'
+[75.949s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib'
+[75.949s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_eval_wheel', 'ld_library_path_lib')
+[75.949s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/ld_library_path_lib.ps1'
+[75.950s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/ld_library_path_lib.dsv'
+[75.950s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/hook/ld_library_path_lib.sh'
+[75.950s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/bin'
+[75.950s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/pkgconfig/ov_eval_wheel.pc'
+[75.950s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/python3.10/site-packages'
+[75.951s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/bin'
+[75.951s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.ps1'
+[75.951s] INFO:colcon.colcon_core.shell:Creating package descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.dsv'
+[75.951s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.sh'
+[75.952s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.bash'
+[75.952s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.zsh'
+[75.952s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/colcon-core/packages/ov_eval_wheel)
+[124.603s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel' returned '0': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel -- -j20 -l20
+[124.604s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel
+[124.688s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ov_init_wheel)
+[124.689s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel' for CMake module files
+[124.689s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel' returned '0': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel
+[124.689s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel' for CMake config files
+[124.690s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_init_wheel', 'cmake_prefix_path')
+[124.690s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/cmake_prefix_path.ps1'
+[124.690s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/cmake_prefix_path.dsv'
+[124.690s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/cmake_prefix_path.sh'
+[124.691s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib'
+[124.691s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_init_wheel', 'ld_library_path_lib')
+[124.691s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/ld_library_path_lib.ps1'
+[124.692s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/ld_library_path_lib.dsv'
+[124.692s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/ld_library_path_lib.sh'
+[124.692s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/bin'
+[124.692s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/pkgconfig/ov_init_wheel.pc'
+[124.692s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/python3.10/site-packages'
+[124.693s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/bin'
+[124.693s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.ps1'
+[124.694s] INFO:colcon.colcon_core.shell:Creating package descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.dsv'
+[124.694s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.sh'
+[124.695s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.bash'
+[124.695s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.zsh'
+[124.695s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/colcon-core/packages/ov_init_wheel)
+[124.696s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ov_init_wheel)
+[124.696s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel' for CMake module files
+[124.696s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel' for CMake config files
+[124.696s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_init_wheel', 'cmake_prefix_path')
+[124.696s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/cmake_prefix_path.ps1'
+[124.697s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/cmake_prefix_path.dsv'
+[124.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/cmake_prefix_path.sh'
+[124.697s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib'
+[124.697s] Level 1:colcon.colcon_core.shell:create_environment_hook('ov_init_wheel', 'ld_library_path_lib')
+[124.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/ld_library_path_lib.ps1'
+[124.697s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/ld_library_path_lib.dsv'
+[124.698s] INFO:colcon.colcon_core.shell:Creating environment hook '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/hook/ld_library_path_lib.sh'
+[124.698s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/bin'
+[124.698s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/pkgconfig/ov_init_wheel.pc'
+[124.698s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/python3.10/site-packages'
+[124.698s] Level 1:colcon.colcon_core.environment:checking '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/bin'
+[124.698s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.ps1'
+[124.699s] INFO:colcon.colcon_core.shell:Creating package descriptor '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.dsv'
+[124.699s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.sh'
+[124.699s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.bash'
+[124.699s] INFO:colcon.colcon_core.shell:Creating package script '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.zsh'
+[124.700s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/colcon-core/packages/ov_init_wheel)
+[124.700s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf' with build type 'ament_cmake'
+[124.701s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf'
+[124.701s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[124.701s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[124.714s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_msckf_wheel
+[125.616s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel' returned '0': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_msckf_wheel
+[125.617s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel -- -j20 -l20

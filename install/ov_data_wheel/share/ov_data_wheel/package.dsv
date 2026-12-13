@@ -1,0 +1,8 @@
+source;share/ov_data_wheel/hook/cmake_prefix_path.ps1
+source;share/ov_data_wheel/hook/cmake_prefix_path.dsv
+source;share/ov_data_wheel/hook/cmake_prefix_path.sh
+source;share/ov_data_wheel/local_setup.bash
+source;share/ov_data_wheel/local_setup.dsv
+source;share/ov_data_wheel/local_setup.ps1
+source;share/ov_data_wheel/local_setup.sh
+source;share/ov_data_wheel/local_setup.zsh

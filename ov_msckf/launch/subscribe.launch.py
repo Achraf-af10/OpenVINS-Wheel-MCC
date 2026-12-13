@@ -22,7 +22,7 @@ launch_args = [
     ),
     DeclareLaunchArgument(
         name="config_path",
-        default_value="",
+        default_value="/ros2_ws/config/openvins_wheel_config/realSense/estimator_config.yaml",
         description="path to estimator_config.yaml. If not given, determined based on provided 'config' above",
     ),
     DeclareLaunchArgument(

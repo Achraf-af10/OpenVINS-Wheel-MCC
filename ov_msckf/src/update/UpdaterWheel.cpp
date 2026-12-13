@@ -3,6 +3,10 @@
 #include "utils/colors.h"
 #include "state/StateHelper.h"
 #include "utils/sensor_data.h"
+#include "utils/quat_ops.h"
+
+#include <algorithm>
+#include <cmath>
 
 #include <boost/math/distributions/chi_squared.hpp>
 
@@ -139,7 +143,24 @@ bool UpdaterWheel::update(double time0, double time1) {
     // Chi2 outlier rejection — same pattern as UpdaterMSCKF / MINS Chi2Check
     MatrixXd P_marg_chi2 = StateHelper::get_marginal_covariance(state, x_order);
     MatrixXd S = H * P_marg_chi2 * H.transpose() + covariance;
-    double chi2 = res.dot(S.llt().solve(res));
+    // A failed factorization / NaN must not silently pass the chi2 gate.
+    if (!H.allFinite() || !res.allFinite() || !covariance.allFinite() || !S.allFinite()) {
+        PRINT_WARNING("[WHEEL] Non-finite update; skipping\n");
+        last_updated_clone_time = time1;
+        return true;
+    }
+    Eigen::LLT<MatrixXd> llt(S);
+    if (llt.info() != Eigen::Success) {
+        PRINT_WARNING("[WHEEL] Innovation covariance is not positive definite; skipping\n");
+        last_updated_clone_time = time1;
+        return true;
+    }
+    double chi2 = res.dot(llt.solve(res));
+    if (!std::isfinite(chi2) || chi2 < 0.0) {
+        PRINT_WARNING("[WHEEL] Invalid chi2; skipping\n");
+        last_updated_clone_time = time1;
+        return true;
+    }
 
     double chi2_check;
     if (res.rows() < 500) {
@@ -175,54 +196,43 @@ bool UpdaterWheel::update(double time0, double time1) {
 bool UpdaterWheel::select_odometry_data(double time0, double time1,
                                          std::vector<OdometryData>& data_vec) {
     std::lock_guard<std::mutex> lck(odometry_data_mtx);
-
-    if (odometry_data.empty() || time1 <= time0) {
-        PRINT_DEBUG("[WHEEL] select_odometry_data: Buffer empty or invalid range\n");
+    data_vec.clear();
+    if (!std::isfinite(time0) || !std::isfinite(time1) || time1 <= time0 ||
+        odometry_data.size() < 2)
         return false;
-    }
 
-    if (odometry_data.back().timestamp < time1 || odometry_data.front().timestamp > time0) {
-        PRINT_DEBUG("[WHEEL] select_odometry_data: Buffer [%.3f, %.3f] does not cover [%.3f, %.3f]\n",
-                    odometry_data.front().timestamp, odometry_data.back().timestamp, time0, time1);
-        return false;
-    }
-
-    bool found_start = false;
-
+    // Interpolation requires finite, strictly increasing timestamps.
+    // Reject invalid input rather than silently integrating negative intervals.
     for (size_t i = 0; i < odometry_data.size(); ++i) {
-        const auto& curr = odometry_data[i];
-
-        // Interpolate at start boundary
-        if (!found_start && i + 1 < odometry_data.size()) {
-            const auto& next = odometry_data[i + 1];
-            if (curr.timestamp <= time0 && next.timestamp > time0) {
-                data_vec.push_back(interpolate_data(curr, next, time0));
-                found_start = true;
-                continue;
-            }
+        const auto& d = odometry_data[i];
+        if (!std::isfinite(d.timestamp) || !d.linear_velocity.allFinite() ||
+            !d.angular_velocity.allFinite() ||
+            (i > 0 && d.timestamp <= odometry_data[i - 1].timestamp)) {
+            PRINT_WARNING("[WHEEL] Invalid or non-increasing odometry data; skipping window\n");
+            return false;
         }
-
-        // Add measurements strictly inside the range
-        if (curr.timestamp >= time0 && curr.timestamp <= time1) {
-            data_vec.push_back(curr);
-        }
-
-        // Interpolate at end boundary
-        if (curr.timestamp < time1 && i + 1 < odometry_data.size()) {
-            const auto& next = odometry_data[i + 1];
-            if (next.timestamp >= time1) {
-                data_vec.push_back(interpolate_data(curr, next, time1));
-                break;
-            }
-        }
-
-        if (curr.timestamp > time1)
-            break;
     }
+    if (odometry_data.front().timestamp > time0 || odometry_data.back().timestamp < time1)
+        return false;
 
-    return data_vec.size() >= 2;
+    auto boundary = [&](double t) -> OdometryData {
+        auto it = std::lower_bound(odometry_data.begin(), odometry_data.end(), t,
+            [](const OdometryData& d, double stamp) { return d.timestamp < stamp; });
+        // The coverage check guarantees it != end(); no extrapolation.
+        if (it->timestamp == t)
+            return *it;
+        return interpolate_data(*(it - 1), *it, t);
+    };
+
+    data_vec.push_back(boundary(time0));
+    for (const auto& d : odometry_data) {
+        if (d.timestamp > time0 && d.timestamp < time1)
+            data_vec.push_back(d);
+    }
+    // Always include the end, even if both boundaries lie in one sample interval.
+    data_vec.push_back(boundary(time1));
+    return true;
 }
-
 
 void UpdaterWheel::clean_old_measurements(double oldest_time) {
     if (oldest_time < 0)
@@ -242,8 +252,8 @@ void UpdaterWheel::preintegration_RK4(double dt, const OdometryData& data1, cons
 
     // -----------------------------------------------------------------------
     // IMPORTANT FRAME CONVENTION:
-    //   All preintegration is done in the ODOMETRY frame (same as MINS).
-    //   delta_R = R_O0toO1  (rotation of O1 expressed in O0 frame)
+    //   Velocities are expressed in the moving wheel body frame, not the fixed ROS odom frame.
+    //   delta_R = R_O0toO1  (maps coordinates in O0 to coordinates in O1)
     //   delta_p = p_O1inO0  (position of O1 origin expressed in O0 frame)
     //
     //   The odometry message already provides velocities in the odometry frame:
@@ -316,7 +326,7 @@ void UpdaterWheel::preintegration_RK4(double dt, const OdometryData& data1, cons
     //
     //   Transition Jacobian F (how current error maps forward):
     //     d(delta_R_new)/d(delta_R) = R_new * R0^T   (rotation composition)
-    //     d(delta_p_new)/d(delta_R) = -R0^T * skew(new_p - p0)
+    //     d(delta_p_new)/d(delta_theta0) = -skew(new_p - p0) * R0^T
     //                               (how a rotation error rotates the position increment)
     //     d(delta_p_new)/d(delta_p) = I
     //
@@ -327,7 +337,7 @@ void UpdaterWheel::preintegration_RK4(double dt, const OdometryData& data1, cons
 
     Matrix<double, 6, 6> F = Matrix<double, 6, 6>::Zero();
     F.block<3,3>(0, 0) = R_new * R0.transpose();
-    F.block<3,3>(3, 0) = -R0.transpose() * skew_x(new_p - p0);
+    F.block<3,3>(3, 0) = -skew_x(new_p - p0) * R0.transpose();
     F.block<3,3>(3, 3) = Matrix3d::Identity();
 
     Matrix<double, 6, 6> G = Matrix<double, 6, 6>::Zero();
@@ -434,24 +444,11 @@ bool UpdaterWheel::compute_linear_system(MatrixXd& H, VectorXd& res,
     // Matrix3d R_O0toO1_fej = R_ItoO * R_I0toI1 * R_ItoO.transpose();
 
     // -----------------------------------------------------------------------
-    // STEP 3: Compute Jacobians — mirrors MINS compute_linear_system_3D
-    //
-    //   Notation: dz_dx = d(predicted_z)/dx
-    //   H = -dz_dx  (because res = z_meas - z_pred, so H = d(res)/dx = -dz_dx)
-    //
-    //   For rotation residual res_r = -log(delta_R * R_O0toO1^T):
-    //     dzr/dth0 = -R_ItoO * R_GtoI1 * R_GtoI0^T  = -R_ItoO * R_I0toI1  (same as MINS)
-    //     dzr/dth1 =  R_ItoO
-    //
-    //   For position residual res_p = delta_p - p_O1inO0:
-    //     dzp/dth0 =  R_ItoO * skew(R_GtoI0*(p_I1inG - p_I0inG) + R_I0toI1^T*p_OinI_in_I0)
-    //     dzp/dp0  = -R_ItoO * R_GtoI0
-    //     dzp/dth1 = -R_ItoO * R_GtoI0 * R_GtoI1^T * skew(p_OinI)  = -R_ItoO * R_I0toI1^T * skew(p_OinI)
-    //     dzp/dp1  =  R_ItoO * R_GtoI0
-    //
-    //   H = -dz_dx, so signs flip.
-    //   BUT res = delta - estimated, so H = d(res)/dx = -d(estimated)/dx = -dz_dx
-    //   We fill H = dz_dx directly (positive), matching MINS which also fills positive.
+    // STEP 3: Measurement Jacobians with the OpenVINS left JPL error:
+    // R_true = Exp(-dtheta) * R_est; StateHelper uses dx = K * residual.
+    // H maps state error to the innovation (not the derivative of residual
+    // with respect to the estimate). These are small-innovation Jacobians,
+    // evaluated at the FEJ states as in the original updater.
     // -----------------------------------------------------------------------
 
     x_order.clear();
@@ -593,52 +590,24 @@ Matrix3d UpdaterWheel::Jr_so3_inv(const Vector3d& w) {
            + (1.0/(theta*theta) - (1.0 + cos(theta)) / (2.0*theta*sin(theta))) * W * W;
 }
 
+// Use the same JPL convention as JPLQuat::update and the OpenVINS state.
+// R(q) has the -2*qw*skew(qv) term; R(q1*q2) = R(q1)*R(q2).
 Vector4d UpdaterWheel::rot_2_quat(const Matrix3d& R) {
-    Vector4d q;
-    double T = R.trace();
-    if (T > 0) {
-        double S = sqrt(T + 1.0) * 2.0;
-        q << (R(2,1)-R(1,2))/S, (R(0,2)-R(2,0))/S, (R(1,0)-R(0,1))/S, 0.25*S;
-    } else if (R(0,0) > R(1,1) && R(0,0) > R(2,2)) {
-        double S = sqrt(1.0 + R(0,0) - R(1,1) - R(2,2)) * 2.0;
-        q << 0.25*S, (R(0,1)+R(1,0))/S, (R(0,2)+R(2,0))/S, (R(2,1)-R(1,2))/S;
-    } else if (R(1,1) > R(2,2)) {
-        double S = sqrt(1.0 + R(1,1) - R(0,0) - R(2,2)) * 2.0;
-        q << (R(0,1)+R(1,0))/S, 0.25*S, (R(1,2)+R(2,1))/S, (R(0,2)-R(2,0))/S;
-    } else {
-        double S = sqrt(1.0 + R(2,2) - R(0,0) - R(1,1)) * 2.0;
-        q << (R(0,2)+R(2,0))/S, (R(1,2)+R(2,1))/S, 0.25*S, (R(1,0)-R(0,1))/S;
-    }
-    return q / q.norm();
+    return ov_core::rot_2_quat(R);
 }
 
 Matrix3d UpdaterWheel::quat_2_Rot(const Vector4d& q) {
-    double qx=q(0), qy=q(1), qz=q(2), qw=q(3);
-    Matrix3d R;
-    R << 1-2*qy*qy-2*qz*qz,  2*qx*qy-2*qz*qw,  2*qx*qz+2*qy*qw,
-         2*qx*qy+2*qz*qw,  1-2*qx*qx-2*qz*qz,  2*qy*qz-2*qx*qw,
-         2*qx*qz-2*qy*qw,    2*qy*qz+2*qx*qw,  1-2*qx*qx-2*qy*qy;
-    return R;
+    return ov_core::quat_2_Rot(q);
 }
 
 Vector4d UpdaterWheel::quat_multiply(const Vector4d& q1, const Vector4d& q2) {
-    Vector4d q;
-    q(0) = q1(3)*q2(0) + q1(0)*q2(3) + q1(1)*q2(2) - q1(2)*q2(1);
-    q(1) = q1(3)*q2(1) - q1(0)*q2(2) + q1(1)*q2(3) + q1(2)*q2(0);
-    q(2) = q1(3)*q2(2) + q1(0)*q2(1) - q1(1)*q2(0) + q1(2)*q2(3);
-    q(3) = q1(3)*q2(3) - q1(0)*q2(0) - q1(1)*q2(1) - q1(2)*q2(2);
-    return q;
+    return ov_core::quat_multiply(q1, q2);
 }
 
 Vector4d UpdaterWheel::quatnorm(const Vector4d& q) {
-    return q / q.norm();
+    return ov_core::quatnorm(q);
 }
 
 Matrix4d UpdaterWheel::Omega(const Vector3d& w) {
-    Matrix4d Om;
-    Om <<  0,     w(2), -w(1),  w(0),
-          -w(2),  0,     w(0),  w(1),
-           w(1), -w(0),  0,     w(2),
-          -w(0), -w(1), -w(2),  0;
-    return Om;
+    return ov_core::Omega(w);
 }

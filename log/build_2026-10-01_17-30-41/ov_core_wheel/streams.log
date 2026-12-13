@@ -1,0 +1,216 @@
+[0.012s] Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_core -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel
+[0.070s] -- The C compiler identification is GNU 11.4.0
+[0.116s] -- The CXX compiler identification is GNU 11.4.0
+[0.120s] -- Detecting C compiler ABI info
+[0.172s] -- Detecting C compiler ABI info - done
+[0.179s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.179s] -- Detecting C compile features
+[0.179s] -- Detecting C compile features - done
+[0.182s] -- Detecting CXX compiler ABI info
+[0.239s] -- Detecting CXX compiler ABI info - done
+[0.246s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.246s] -- Detecting CXX compile features
+[0.247s] -- Detecting CXX compile features - done
+[0.271s] -- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") 
+[0.398s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem thread date_time 
+[0.399s] -- OPENCV: 4.5.4 | BOOST: 1.74.0
+[0.405s] -- PYTHON VERSION: 3.10.12
+[0.405s] -- PYTHON INCLUDE: /usr/include/python3.10
+[0.405s] -- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.519s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.574s] -- ROS *2* version found, building ROS2.cmake
+[0.576s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.606s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.609s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.616s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.627s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.638s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.678s] -- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.680s] -- Found rmw_cyclonedds_cpp: 1.3.5 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.700s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.706s] -- Found Threads: TRUE  
+[0.745s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.823s] -- Configuring done
+[0.837s] -- Generating done
+[0.842s] -- Build files have been written to: /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel
+[0.849s] Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_core -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel
+[0.849s] Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel -- -j20 -l20
+[0.889s] [ 10%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackKLT.cpp.o[0m
+[0.889s] [ 15%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackBase.cpp.o[0m
+[0.890s] [ 15%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/feat/Feature.cpp.o[0m
+[0.890s] [ 21%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackDescriptor.cpp.o[0m
+[0.890s] [ 26%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackSIM.cpp.o[0m
+[0.890s] [ 31%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/dummy.cpp.o[0m
+[0.890s] [ 36%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/cpi/CpiV1.cpp.o[0m
+[0.890s] [ 47%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/cpi/CpiV2.cpp.o[0m
+[0.890s] [ 47%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/types/Landmark.cpp.o[0m
+[0.890s] [ 52%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/sim/BsplineSE3.cpp.o[0m
+[0.891s] [ 57%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/feat/FeatureDatabase.cpp.o[0m
+[0.891s] [ 63%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackAruco.cpp.o[0m
+[0.891s] [ 68%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/feat/FeatureInitializer.cpp.o[0m
+[0.891s] [ 73%] [32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/utils/print.cpp.o[0m
+[18.337s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:341[m[K,
+[18.337s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[18.337s]                  from [01m[K/usr/include/eigen3/Eigen/Eigen:1[m[K,
+[18.337s]                  from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/utils/opencv_yaml_parse.h:25[m[K,
+[18.337s]                  from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/feat/FeatureInitializerOptions.h:25[m[K,
+[18.337s]                  from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/feat/FeatureInitializer.h:27[m[K,
+[18.337s]                  from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/feat/FeatureInitializer.cpp:22[m[K:
+[18.337s] [01m[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:[m[K In function ‘[01m[Kstatic void Eigen::internal::trmv_selector<Mode, 1>::run(const Lhs&, const Rhs&, Dest&, const typename Dest::Scalar&) [with Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Block<Eigen::Matrix<double, -1, -1>, -1, -1, false>, -1, -1, false> >; Rhs = Eigen::Transpose<const Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 1, -1> >, const Eigen::Transpose<const Eigen::Block<const Eigen::Block<const Eigen::Block<Eigen::Matrix<double, -1, -1>, -1, -1, false>, -1, 1, true>, -1, 1, false> > > >; Dest = Eigen::Transpose<Eigen::Block<Eigen::Block<Eigen::Matrix<double, -1, -1, 1, -1, -1>, 1, -1, true>, 1, -1, false> >; int Mode = 6][m[K’:
+[18.337s] [01m[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:332:12:[m[K [01;35m[Kwarning: [m[K‘[01m[Kresult[m[K’ may be used uninitialized [[01;35m[K-Wmaybe-uninitialized[m[K]
+[18.337s]   327 |     [01;35m[Kinternal::triangular_matrix_vector_product[m[K
+[18.337s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[18.337s]   328 | [01;35m[K      <Index,Mode,[m[K
+[18.337s]       |       [01;35m[K~~~~~~~~~~~~[m[K
+[18.337s]   329 | [01;35m[K       LhsScalar, LhsBlasTraits::NeedToConjugate,[m[K
+[18.337s]       |        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[18.337s]   330 | [01;35m[K       RhsScalar, RhsBlasTraits::NeedToConjugate,[m[K
+[18.337s]       |        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[18.337s]   331 | [01;35m[K       RowMajor>[m[K
+[18.337s]       |        [01;35m[K~~~~~~~~~[m[K
+[18.337s]   332 | [01;35m[K      ::run(actualLhs.rows(),actualLhs.cols(),[m[K
+[18.337s]       |       [01;35m[K~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[18.337s]   333 | [01;35m[K            actualLhs.data(),actualLhs.outerStride(),[m[K
+[18.337s]       |             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[18.337s]   334 | [01;35m[K            actualRhsPtr,1,[m[K
+[18.337s]       |             [01;35m[K~~~~~~~~~~~~~~~[m[K
+[18.337s]   335 | [01;35m[K            dest.data(),dest.innerStride(),[m[K
+[18.337s]       |             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[18.337s]   336 | [01;35m[K            actualAlpha)[m[K;
+[18.337s]       |             [01;35m[K~~~~~~~~~~~~[m[K
+[18.337s] [01m[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:105:24:[m[K [01;36m[Knote: [m[Kby argument 5 of type ‘[01m[Kconst double*[m[K’ to ‘[01m[Kstatic void Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::run(Index, Index, const LhsScalar*, Index, const RhsScalar*, Index, Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::ResScalar*, Index, const ResScalar&) [with Index = long int; int Mode = 6; LhsScalar = double; bool ConjLhs = false; RhsScalar = double; bool ConjRhs = false; int Version = 0][m[K’ declared here
+[18.338s]   105 | EIGEN_DONT_INLINE void [01;36m[Ktriangular_matrix_vector_product<Index,Mode,LhsScalar,ConjLhs,RhsScalar,ConjRhs,RowMajor,Version>[m[K
+[18.338s]       |                        [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[24.557s] [ 78%] [32m[1mLinking CXX shared library libov_core_wheel_lib.so[0m
+[25.451s] [ 78%] Built target ov_core_wheel_lib
+[25.467s] [ 84%] [32mBuilding CXX object CMakeFiles/test_webcam.dir/src/test_webcam.cpp.o[0m
+[25.468s] [ 89%] [32mBuilding CXX object CMakeFiles/test_profile.dir/src/test_profile.cpp.o[0m
+[32.870s] [ 94%] [32m[1mLinking CXX executable test_webcam[0m
+[33.287s] [ 94%] Built target test_webcam
+[38.779s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:341[m[K,
+[38.779s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[38.779s]                  from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/test_profile.cpp:27[m[K:
+[38.779s] [01m[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:[m[K In function ‘[01m[Kstatic void Eigen::internal::trmv_selector<Mode, 1>::run(const Lhs&, const Rhs&, Dest&, const typename Dest::Scalar&) [with Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Block<Eigen::Matrix<double, -1, -1>, -1, -1, false>, -1, -1, false> >; Rhs = Eigen::Transpose<const Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 1, -1> >, const Eigen::Transpose<const Eigen::Block<const Eigen::Block<const Eigen::Block<Eigen::Matrix<double, -1, -1>, -1, -1, false>, -1, 1, true>, -1, 1, false> > > >; Dest = Eigen::Transpose<Eigen::Block<Eigen::Block<Eigen::Matrix<double, -1, -1, 1, -1, -1>, 1, -1, true>, 1, -1, false> >; int Mode = 6][m[K’:
+[38.779s] [01m[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:332:12:[m[K [01;35m[Kwarning: [m[K‘[01m[Kresult[m[K’ may be used uninitialized [[01;35m[K-Wmaybe-uninitialized[m[K]
+[38.779s]   327 |     [01;35m[Kinternal::triangular_matrix_vector_product[m[K
+[38.779s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[38.779s]   328 | [01;35m[K      <Index,Mode,[m[K
+[38.779s]       |       [01;35m[K~~~~~~~~~~~~[m[K
+[38.779s]   329 | [01;35m[K       LhsScalar, LhsBlasTraits::NeedToConjugate,[m[K
+[38.779s]       |        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[38.779s]   330 | [01;35m[K       RhsScalar, RhsBlasTraits::NeedToConjugate,[m[K
+[38.779s]       |        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[38.779s]   331 | [01;35m[K       RowMajor>[m[K
+[38.779s]       |        [01;35m[K~~~~~~~~~[m[K
+[38.779s]   332 | [01;35m[K      ::run(actualLhs.rows(),actualLhs.cols(),[m[K
+[38.779s]       |       [01;35m[K~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[38.779s]   333 | [01;35m[K            actualLhs.data(),actualLhs.outerStride(),[m[K
+[38.779s]       |             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[38.779s]   334 | [01;35m[K            actualRhsPtr,1,[m[K
+[38.779s]       |             [01;35m[K~~~~~~~~~~~~~~~[m[K
+[38.779s]   335 | [01;35m[K            dest.data(),dest.innerStride(),[m[K
+[38.779s]       |             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[38.779s]   336 | [01;35m[K            actualAlpha)[m[K;
+[38.779s]       |             [01;35m[K~~~~~~~~~~~~[m[K
+[38.779s] [01m[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:105:24:[m[K [01;36m[Knote: [m[Kby argument 5 of type ‘[01m[Kconst double*[m[K’ to ‘[01m[Kstatic void Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::run(Index, Index, const LhsScalar*, Index, const RhsScalar*, Index, Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::ResScalar*, Index, const ResScalar&) [with Index = long int; int Mode = 6; LhsScalar = double; bool ConjLhs = false; RhsScalar = double; bool ConjRhs = false; int Version = 0][m[K’ declared here
+[38.779s]   105 | EIGEN_DONT_INLINE void [01;36m[Ktriangular_matrix_vector_product<Index,Mode,LhsScalar,ConjLhs,RhsScalar,ConjRhs,RowMajor,Version>[m[K
+[38.779s]       |                        [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[43.637s] [01m[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:[m[K In function ‘[01m[Kstatic void Eigen::internal::trmv_selector<Mode, 1>::run(const Lhs&, const Rhs&, Dest&, const typename Dest::Scalar&) [with Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Block<Eigen::Matrix<float, -1, -1>, -1, -1, false>, -1, -1, false> >; Rhs = Eigen::Transpose<const Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<float, float>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<float>, const Eigen::Matrix<float, 1, -1> >, const Eigen::Transpose<const Eigen::Block<const Eigen::Block<const Eigen::Block<Eigen::Matrix<float, -1, -1>, -1, -1, false>, -1, 1, true>, -1, 1, false> > > >; Dest = Eigen::Transpose<Eigen::Block<Eigen::Block<Eigen::Matrix<float, -1, -1, 1, -1, -1>, 1, -1, true>, 1, -1, false> >; int Mode = 6][m[K’:
+[43.638s] [01m[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:332:12:[m[K [01;35m[Kwarning: [m[K‘[01m[Kresult[m[K’ may be used uninitialized [[01;35m[K-Wmaybe-uninitialized[m[K]
+[43.638s]   327 |     [01;35m[Kinternal::triangular_matrix_vector_product[m[K
+[43.638s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[43.638s]   328 | [01;35m[K      <Index,Mode,[m[K
+[43.638s]       |       [01;35m[K~~~~~~~~~~~~[m[K
+[43.638s]   329 | [01;35m[K       LhsScalar, LhsBlasTraits::NeedToConjugate,[m[K
+[43.638s]       |        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[43.638s]   330 | [01;35m[K       RhsScalar, RhsBlasTraits::NeedToConjugate,[m[K
+[43.638s]       |        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[43.638s]   331 | [01;35m[K       RowMajor>[m[K
+[43.638s]       |        [01;35m[K~~~~~~~~~[m[K
+[43.638s]   332 | [01;35m[K      ::run(actualLhs.rows(),actualLhs.cols(),[m[K
+[43.638s]       |       [01;35m[K~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[43.638s]   333 | [01;35m[K            actualLhs.data(),actualLhs.outerStride(),[m[K
+[43.638s]       |             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[43.638s]   334 | [01;35m[K            actualRhsPtr,1,[m[K
+[43.638s]       |             [01;35m[K~~~~~~~~~~~~~~~[m[K
+[43.638s]   335 | [01;35m[K            dest.data(),dest.innerStride(),[m[K
+[43.638s]       |             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[43.638s]   336 | [01;35m[K            actualAlpha)[m[K;
+[43.638s]       |             [01;35m[K~~~~~~~~~~~~[m[K
+[43.638s] [01m[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:105:24:[m[K [01;36m[Knote: [m[Kby argument 5 of type ‘[01m[Kconst float*[m[K’ to ‘[01m[Kstatic void Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::run(Index, Index, const LhsScalar*, Index, const RhsScalar*, Index, Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::ResScalar*, Index, const ResScalar&) [with Index = long int; int Mode = 6; LhsScalar = float; bool ConjLhs = false; RhsScalar = float; bool ConjRhs = false; int Version = 0][m[K’ declared here
+[43.638s]   105 | EIGEN_DONT_INLINE void [01;36m[Ktriangular_matrix_vector_product<Index,Mode,LhsScalar,ConjLhs,RhsScalar,ConjRhs,RowMajor,Version>[m[K
+[43.638s]       |                        [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[49.315s] [100%] [32m[1mLinking CXX executable test_profile[0m
+[49.694s] [100%] Built target test_profile
+[49.703s] Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel -- -j20 -l20
+[49.703s] Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel
+[49.708s] -- Install configuration: ""
+[49.708s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/libov_core_wheel_lib.so
+[49.743s] -- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/libov_core_wheel_lib.so" to ""
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/Vec.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/PoseJPL.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/LandmarkRepresentation.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/JPLQuat.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/Landmark.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/IMU.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/Type.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cam
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cam/CamBase.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cam/CamRadtan.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cam/CamEqui.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cpi
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cpi/CpiV2.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cpi/CpiV1.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cpi/CpiBase.h
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat
+[49.744s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/FeatureHelper.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/Feature.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/FeatureInitializer.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/FeatureInitializerOptions.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/FeatureDatabase.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/sim
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/sim/BsplineSE3.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/quat_ops.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/print.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/colors.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/opencv_yaml_parse.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/dataset_reader.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/opencv_lambda_body.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/sensor_data.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/Grider_GRID.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/Grider_FAST.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackSIM.h
+[49.745s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackKLT.h
+[49.746s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackDescriptor.h
+[49.746s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackBase.h
+[49.746s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackAruco.h
+[49.746s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/plot
+[49.746s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/plot/matplotlibcpp.h
+[49.746s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/library_path.sh
+[49.746s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/library_path.dsv
+[49.746s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/ov_core_wheel/test_webcam
+[49.750s] -- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/ov_core_wheel/test_webcam" to ""
+[49.751s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/ov_core_wheel/test_profile
+[49.765s] -- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/ov_core_wheel/test_profile" to ""
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ament_index/resource_index/package_run_dependencies/ov_core_wheel
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ament_index/resource_index/parent_prefix_path/ov_core_wheel
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/ament_prefix_path.sh
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/ament_prefix_path.dsv
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/path.sh
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/path.dsv
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/local_setup.bash
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/local_setup.sh
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/local_setup.zsh
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/local_setup.dsv
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.dsv
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ament_index/resource_index/packages/ov_core_wheel
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake/ament_cmake_export_include_directories-extras.cmake
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake/ament_cmake_export_libraries-extras.cmake
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake/ov_core_wheelConfig.cmake
+[49.766s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake/ov_core_wheelConfig-version.cmake
+[49.767s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.xml
+[49.768s] Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel

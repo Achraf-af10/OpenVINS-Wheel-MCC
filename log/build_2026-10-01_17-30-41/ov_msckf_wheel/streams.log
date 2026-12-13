@@ -1,0 +1,77 @@
+[0.012s] Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_msckf_wheel
+[0.049s] -- The C compiler identification is GNU 11.4.0
+[0.087s] -- The CXX compiler identification is GNU 11.4.0
+[0.092s] -- Detecting C compiler ABI info
+[0.141s] -- Detecting C compiler ABI info - done
+[0.146s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.146s] -- Detecting C compile features
+[0.146s] -- Detecting C compile features - done
+[0.147s] -- Detecting CXX compiler ABI info
+[0.204s] -- Detecting CXX compiler ABI info - done
+[0.208s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.208s] -- Detecting CXX compile features
+[0.209s] -- Detecting CXX compile features - done
+[0.231s] -- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") 
+[0.350s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem thread date_time 
+[0.353s] -- Found Threads: TRUE  
+[0.353s] -- Found required Ceres dependency: Eigen version 3.4.0 in /usr/include/eigen3
+[0.356s] -- Found required Ceres dependency: glog
+[0.357s] -- Found required Ceres dependency: gflags
+[0.357s] -- Found Ceres version: 2.0.0 installed in: /usr with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]
+[0.357s] -- OPENCV: 4.5.4 | BOOST: 1.74.0 | CERES: 2.0.0
+[0.461s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.519s] -- ROS *2* version found, building ROS2.cmake
+[0.521s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.552s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.554s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.559s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.566s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.577s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.602s] -- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.604s] -- Found rmw_cyclonedds_cpp: 1.3.5 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.617s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.664s] -- Found tf2_ros: 0.25.23 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.752s] -- Found tf2_geometry_msgs: 0.25.23 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[0.758s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.759s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.759s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.763s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.773s] -- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.785s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.788s] -- Found image_transport: 3.1.13 (/opt/ros/humble/share/image_transport/cmake)
+[0.802s] -- Found ov_core_wheel: 2.7.0 (/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake)
+[0.803s] -- Found ov_init_wheel: 2.7.0 (/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake)
+[0.869s] -- Configuring done
+[0.898s] -- Generating done
+[0.906s] -- Build files have been written to: /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel
+[0.914s] Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel' returned '0': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_msckf_wheel
+[0.915s] Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel': AMENT_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble LD_LIBRARY_PATH=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel -- -j20 -l20
+[0.958s] [  4%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/state/StateHelper.cpp.o[0m
+[0.958s] [  8%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/dummy.cpp.o[0m
+[0.958s] [ 13%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/core/VioManager.cpp.o[0m
+[0.958s] [ 21%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/core/VioManagerHelper.cpp.o[0m
+[0.958s] [ 21%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterSLAM.cpp.o[0m
+[0.958s] [ 26%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/ros/ROS2Visualizer.cpp.o[0m
+[0.958s] [ 30%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/sim/Simulator.cpp.o[0m
+[0.958s] [ 39%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/state/Propagator.cpp.o[0m
+[0.958s] [ 39%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/state/State.cpp.o[0m
+[0.958s] [ 43%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterZeroVelocity.cpp.o[0m
+[0.959s] [ 47%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterWheel.cpp.o[0m
+[0.959s] [ 52%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterHelper.cpp.o[0m
+[0.959s] [ 56%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/ros/ROSVisualizerHelper.cpp.o[0m
+[0.959s] [ 60%] [32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterMSCKF.cpp.o[0m
+[1.116s] In file included from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROSVisualizerHelper.h:37[m[K,
+[1.126s]                  from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROSVisualizerHelper.cpp:22[m[K:
+[1.126s] [01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+[1.126s]    35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+[1.126s]       |  [01;35m[K^~~~~~~[m[K
+[1.240s] In file included from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.h:45[m[K,
+[1.240s]                  from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.cpp:22[m[K:
+[1.240s] [01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+[1.240s]    35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+[1.240s]       |  [01;35m[K^~~~~~~[m[K
+[3.155s] In file included from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.h:28[m[K,
+[3.155s]                  from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.cpp:22[m[K:
+[3.155s] [01m[K/opt/ros/humble/include/image_transport/image_transport/image_transport.h:32:89:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Warning: This header is deprecated. Use 'image_transport.hpp' instead[m[K’
+[3.155s]    32 | #pragma message ("Warning: This header is deprecated. Use 'image_transport.hpp' instead"[01;36m[K)[m[K
+[3.155s]       |                                                                                         [01;36m[K^[m[K

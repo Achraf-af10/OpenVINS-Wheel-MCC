@@ -1,0 +1,108 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem thread date_time 
+-- Found Threads: TRUE  
+-- Found required Ceres dependency: Eigen version 3.4.0 in /usr/include/eigen3
+-- Found required Ceres dependency: glog
+-- Found required Ceres dependency: gflags
+-- Found Ceres version: 2.0.0 installed in: /usr with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]
+-- OPENCV: 4.5.4 | BOOST: 1.74.0 | CERES: 2.0.0
+-- PYTHON VERSION: 3.10.12
+-- PYTHON INCLUDE: /usr/include/python3.10
+-- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- ROS *2* version found, building ROS2.cmake
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 1.3.5 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found ov_core_wheel: 2.7.0 (/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel
+[  6%] [32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/ceres/Factor_ImageReprojCalib.cpp.o[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/ceres/Factor_GenericPrior.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/init/InertialInitializer.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/ceres/State_JPLQuatLocal.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/dummy.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/dynamic/DynamicInitializer.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/static/StaticInitializer.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/ceres/Factor_ImuCPIv1.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/sim/SimulatorInit.cpp.o[0m
+[ 62%] [32m[1mLinking CXX shared library libov_init_wheel_lib.so[0m
+[ 62%] Built target ov_init_wheel_lib
+[ 68%] [32mBuilding CXX object CMakeFiles/test_dynamic_init.dir/src/test_dynamic_init.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/test_simulation.dir/src/test_simulation.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/test_dynamic_mle.dir/src/test_dynamic_mle.cpp.o[0m
+[ 87%] [32m[1mLinking CXX executable test_simulation[0m
+[ 87%] Built target test_simulation
+[ 93%] [32m[1mLinking CXX executable test_dynamic_mle[0m
+[ 93%] Built target test_dynamic_mle
+[100%] [32m[1mLinking CXX executable test_dynamic_init[0m
+[100%] Built target test_dynamic_init
+-- Install configuration: ""
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/libov_init_wheel_lib.so
+-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/libov_init_wheel_lib.so" to ""
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/dynamic
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/dynamic/DynamicInitializer.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/init
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/init/InertialInitializer.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/init/InertialInitializerOptions.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/static
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/static/StaticInitializer.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/sim
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/sim/SimulatorInit.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/utils
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/utils/helper.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres/Factor_ImageReprojCalib.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres/Factor_ImuCPIv1.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres/State_JPLQuatLocal.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres/Factor_GenericPrior.h
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/library_path.sh
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/library_path.dsv
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_simulation
+-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_simulation" to ""
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_dynamic_mle
+-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_dynamic_mle" to ""
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_dynamic_init
+-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_dynamic_init" to ""
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/launch/
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/launch//dynamic.launch
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/launch//mle.launch
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/launch//display.rviz
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ament_index/resource_index/package_run_dependencies/ov_init_wheel
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ament_index/resource_index/parent_prefix_path/ov_init_wheel
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/ament_prefix_path.sh
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/ament_prefix_path.dsv
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/path.sh
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/path.dsv
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/local_setup.bash
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/local_setup.sh
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/local_setup.zsh
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/local_setup.dsv
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.dsv
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ament_index/resource_index/packages/ov_init_wheel
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake/ov_init_wheelConfig.cmake
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake/ov_init_wheelConfig-version.cmake
+-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.xml

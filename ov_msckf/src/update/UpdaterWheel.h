@@ -45,7 +45,7 @@ public:
     bool is_pure_rotation() const { return last_was_pure_rotation; }
 
     /**
-     * @brief Set extrinsic calibration (IMU to Odometry frame)
+     * @brief Set extrinsic calibration (wheel body to IMU frame)
      * @param T_imu_odom 4x4 transformation matrix
      */
     void set_extrinsics(const Eigen::Matrix4d& T) {
@@ -54,8 +54,8 @@ public:
 
     /**
      * @brief Set noise parameters
-     * @param gyro_noise Gyroscope noise (rad/s)
-     * @param vel_noise Velocity noise (m/s)
+     * @param gyro_noise Angular velocity white-noise density (used as variance/dt)
+     * @param vel_noise Linear velocity white-noise density (used as variance/dt)
      */
     void set_noise(double gyro_noise, double vel_noise, double pos_noise) {
         noise_gyro = gyro_noise;
@@ -202,7 +202,7 @@ private:
     Eigen::Matrix3d delta_R;
     Eigen::Matrix<double, 6, 6> covariance;
 
-    /// Extrinsic calibration (IMU to Odometry)
+    /// Extrinsic calibration: wheel body -> IMU, translation p_OinI
     Eigen::Matrix4d T_imu_odom = Eigen::Matrix4d::Identity();
 
     /// Noise parameters (ackermann-specific)

@@ -1,0 +1,39 @@
+[0.008s] Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_data -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel
+[0.065s] -- The C compiler identification is GNU 11.4.0
+[0.104s] -- The CXX compiler identification is GNU 11.4.0
+[0.110s] -- Detecting C compiler ABI info
+[0.166s] -- Detecting C compiler ABI info - done
+[0.173s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.173s] -- Detecting C compile features
+[0.173s] -- Detecting C compile features - done
+[0.175s] -- Detecting CXX compiler ABI info
+[0.234s] -- Detecting CXX compiler ABI info - done
+[0.241s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.241s] -- Detecting CXX compile features
+[0.242s] -- Detecting CXX compile features - done
+[0.357s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.422s] -- ROS *2* version found
+[0.467s] -- Configuring done
+[0.469s] -- Generating done
+[0.470s] -- Build files have been written to: /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel
+[0.473s] Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /ros2_ws/src/OpenVINS-Wheel-MCC/ov_data -DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel
+[0.474s] Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel -- -j20 -l20
+[0.503s] Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel -- -j20 -l20
+[0.510s] Invoking command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel
+[0.514s] -- Install configuration: ""
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ament_index/resource_index/package_run_dependencies/ov_data_wheel
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ament_index/resource_index/parent_prefix_path/ov_data_wheel
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/environment/ament_prefix_path.sh
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/environment/ament_prefix_path.dsv
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/environment/path.sh
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/environment/path.dsv
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/local_setup.bash
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/local_setup.sh
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/local_setup.zsh
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/local_setup.dsv
+[0.514s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.dsv
+[0.515s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ament_index/resource_index/packages/ov_data_wheel
+[0.515s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/cmake/ov_data_wheelConfig.cmake
+[0.515s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/cmake/ov_data_wheelConfig-version.cmake
+[0.515s] -- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.xml
+[0.516s] Invoked command in '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel

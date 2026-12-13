@@ -1,0 +1,15 @@
+In file included from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROSVisualizerHelper.h:37[m[K,
+                 from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROSVisualizerHelper.cpp:22[m[K:
+[01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+   35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.h:45[m[K,
+                 from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.cpp:22[m[K:
+[01m[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:[m[K [01;35m[Kwarning: [m[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [[01;35m[K-Wcpp[m[K]
+   35 | #[01;35m[Kwarning[m[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead
+      |  [01;35m[K^~~~~~~[m[K
+In file included from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.h:28[m[K,
+                 from [01m[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.cpp:22[m[K:
+[01m[K/opt/ros/humble/include/image_transport/image_transport/image_transport.h:32:89:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Warning: This header is deprecated. Use 'image_transport.hpp' instead[m[K’
+   32 | #pragma message ("Warning: This header is deprecated. Use 'image_transport.hpp' instead"[01;36m[K)[m[K
+      |                                                                                         [01;36m[K^[m[K

@@ -1,0 +1,1977 @@
+[0.000000] (-) TimerEvent: {}
+[0.000110] (ov_core_wheel) JobQueued: {'identifier': 'ov_core_wheel', 'dependencies': OrderedDict()}
+[0.000145] (ov_data_wheel) JobQueued: {'identifier': 'ov_data_wheel', 'dependencies': OrderedDict()}
+[0.000169] (ov_eval_wheel) JobQueued: {'identifier': 'ov_eval_wheel', 'dependencies': OrderedDict([('ov_core_wheel', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel')])}
+[0.000221] (ov_init_wheel) JobQueued: {'identifier': 'ov_init_wheel', 'dependencies': OrderedDict([('ov_core_wheel', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel')])}
+[0.000241] (ov_msckf_wheel) JobQueued: {'identifier': 'ov_msckf_wheel', 'dependencies': OrderedDict([('ov_core_wheel', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel'), ('ov_init_wheel', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel')])}
+[0.000266] (ov_core_wheel) JobStarted: {'identifier': 'ov_core_wheel'}
+[0.005542] (ov_data_wheel) JobStarted: {'identifier': 'ov_data_wheel'}
+[0.008942] (ov_core_wheel) JobProgress: {'identifier': 'ov_core_wheel', 'progress': 'cmake'}
+[0.009681] (ov_core_wheel) Command: {'cmd': ['/usr/bin/cmake', '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core', '-DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[0.012031] (ov_data_wheel) JobProgress: {'identifier': 'ov_data_wheel', 'progress': 'cmake'}
+[0.012273] (ov_data_wheel) Command: {'cmd': ['/usr/bin/cmake', '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_data', '-DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[0.070360] (ov_data_wheel) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.070711] (ov_core_wheel) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099584] (-) TimerEvent: {}
+[0.109977] (ov_data_wheel) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.116037] (ov_core_wheel) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.116214] (ov_data_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.120220] (ov_core_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.171846] (ov_core_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.172027] (ov_data_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.178486] (ov_data_wheel) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.178717] (ov_data_wheel) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.178819] (ov_core_wheel) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.178993] (ov_core_wheel) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.179073] (ov_data_wheel) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.179347] (ov_core_wheel) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.181023] (ov_data_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.181887] (ov_core_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199712] (-) TimerEvent: {}
+[0.239364] (ov_core_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.239545] (ov_data_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.246251] (ov_core_wheel) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.246510] (ov_core_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.246802] (ov_data_wheel) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.246913] (ov_core_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.247074] (ov_data_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.247514] (ov_data_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.271626] (ov_core_wheel) StdoutLine: {'line': b'-- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") \n'}
+[0.299889] (-) TimerEvent: {}
+[0.363145] (ov_data_wheel) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.398599] (ov_core_wheel) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem thread date_time \n'}
+[0.399247] (ov_core_wheel) StdoutLine: {'line': b'-- OPENCV: 4.5.4 | BOOST: 1.74.0\n'}
+[0.399962] (-) TimerEvent: {}
+[0.405479] (ov_core_wheel) StdoutLine: {'line': b'-- PYTHON VERSION: 3.10.12\n'}
+[0.405577] (ov_core_wheel) StdoutLine: {'line': b'-- PYTHON INCLUDE: /usr/include/python3.10\n'}
+[0.405646] (ov_core_wheel) StdoutLine: {'line': b'-- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[0.428124] (ov_data_wheel) StdoutLine: {'line': b'-- ROS *2* version found\n'}
+[0.472399] (ov_data_wheel) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.474402] (ov_data_wheel) StdoutLine: {'line': b'-- Generating done\n'}
+[0.475712] (ov_data_wheel) StdoutLine: {'line': b'-- Build files have been written to: /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel\n'}
+[0.478559] (ov_data_wheel) CommandEnded: {'returncode': 0}
+[0.478995] (ov_data_wheel) JobProgress: {'identifier': 'ov_data_wheel', 'progress': 'build'}
+[0.479682] (ov_data_wheel) Command: {'cmd': ['/usr/bin/cmake', '--build', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel', '--', '-j20', '-l20'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[0.500059] (-) TimerEvent: {}
+[0.508375] (ov_data_wheel) CommandEnded: {'returncode': 0}
+[0.508840] (ov_data_wheel) JobProgress: {'identifier': 'ov_data_wheel', 'progress': 'install'}
+[0.515493] (ov_data_wheel) Command: {'cmd': ['/usr/bin/cmake', '--install', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_data_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[0.519591] (ov_core_wheel) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.519730] (ov_data_wheel) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.519804] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ament_index/resource_index/package_run_dependencies/ov_data_wheel\n'}
+[0.519893] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ament_index/resource_index/parent_prefix_path/ov_data_wheel\n'}
+[0.519958] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/environment/ament_prefix_path.sh\n'}
+[0.520003] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/environment/ament_prefix_path.dsv\n'}
+[0.520040] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/environment/path.sh\n'}
+[0.520078] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/environment/path.dsv\n'}
+[0.520119] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/local_setup.bash\n'}
+[0.520159] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/local_setup.sh\n'}
+[0.520198] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/local_setup.zsh\n'}
+[0.520236] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/local_setup.dsv\n'}
+[0.520274] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.dsv\n'}
+[0.520329] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ament_index/resource_index/packages/ov_data_wheel\n'}
+[0.520385] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/cmake/ov_data_wheelConfig.cmake\n'}
+[0.520426] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/cmake/ov_data_wheelConfig-version.cmake\n'}
+[0.520468] (ov_data_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_data_wheel/share/ov_data_wheel/package.xml\n'}
+[0.521460] (ov_data_wheel) CommandEnded: {'returncode': 0}
+[0.536302] (ov_data_wheel) JobEnded: {'identifier': 'ov_data_wheel', 'rc': 0}
+[0.574439] (ov_core_wheel) StdoutLine: {'line': b'-- ROS *2* version found, building ROS2.cmake\n'}
+[0.576192] (ov_core_wheel) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.600192] (-) TimerEvent: {}
+[0.605911] (ov_core_wheel) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.609584] (ov_core_wheel) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.616082] (ov_core_wheel) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.626784] (ov_core_wheel) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.638682] (ov_core_wheel) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.677973] (ov_core_wheel) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.680380] (ov_core_wheel) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.5 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.699788] (ov_core_wheel) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.700283] (-) TimerEvent: {}
+[0.706168] (ov_core_wheel) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.745054] (ov_core_wheel) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[0.800457] (-) TimerEvent: {}
+[0.823660] (ov_core_wheel) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.837136] (ov_core_wheel) StdoutLine: {'line': b'-- Generating done\n'}
+[0.841950] (ov_core_wheel) StdoutLine: {'line': b'-- Build files have been written to: /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel\n'}
+[0.848747] (ov_core_wheel) CommandEnded: {'returncode': 0}
+[0.849225] (ov_core_wheel) JobProgress: {'identifier': 'ov_core_wheel', 'progress': 'build'}
+[0.849251] (ov_core_wheel) Command: {'cmd': ['/usr/bin/cmake', '--build', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel', '--', '-j20', '-l20'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[0.889423] (ov_core_wheel) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackKLT.cpp.o\x1b[0m\n'}
+[0.889645] (ov_core_wheel) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackBase.cpp.o\x1b[0m\n'}
+[0.889779] (ov_core_wheel) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/feat/Feature.cpp.o\x1b[0m\n'}
+[0.889906] (ov_core_wheel) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackDescriptor.cpp.o\x1b[0m\n'}
+[0.890021] (ov_core_wheel) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackSIM.cpp.o\x1b[0m\n'}
+[0.890117] (ov_core_wheel) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/dummy.cpp.o\x1b[0m\n'}
+[0.890228] (ov_core_wheel) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/cpi/CpiV1.cpp.o\x1b[0m\n'}
+[0.890424] (ov_core_wheel) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/cpi/CpiV2.cpp.o\x1b[0m\n'}
+[0.890543] (ov_core_wheel) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/types/Landmark.cpp.o\x1b[0m\n'}
+[0.890669] (ov_core_wheel) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/sim/BsplineSE3.cpp.o\x1b[0m\n'}
+[0.890779] (ov_core_wheel) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/feat/FeatureDatabase.cpp.o\x1b[0m\n'}
+[0.890868] (ov_core_wheel) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/track/TrackAruco.cpp.o\x1b[0m\n'}
+[0.890974] (ov_core_wheel) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/feat/FeatureInitializer.cpp.o\x1b[0m\n'}
+[0.891102] (ov_core_wheel) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/ov_core_wheel_lib.dir/src/utils/print.cpp.o\x1b[0m\n'}
+[0.900543] (-) TimerEvent: {}
+[1.000822] (-) TimerEvent: {}
+[1.101945] (-) TimerEvent: {}
+[1.202304] (-) TimerEvent: {}
+[1.302572] (-) TimerEvent: {}
+[1.402967] (-) TimerEvent: {}
+[1.503352] (-) TimerEvent: {}
+[1.603654] (-) TimerEvent: {}
+[1.703977] (-) TimerEvent: {}
+[1.804377] (-) TimerEvent: {}
+[1.904959] (-) TimerEvent: {}
+[2.005387] (-) TimerEvent: {}
+[2.105804] (-) TimerEvent: {}
+[2.206247] (-) TimerEvent: {}
+[2.306638] (-) TimerEvent: {}
+[2.406935] (-) TimerEvent: {}
+[2.507284] (-) TimerEvent: {}
+[2.607651] (-) TimerEvent: {}
+[2.708113] (-) TimerEvent: {}
+[2.808552] (-) TimerEvent: {}
+[2.908948] (-) TimerEvent: {}
+[3.009304] (-) TimerEvent: {}
+[3.118874] (-) TimerEvent: {}
+[3.219258] (-) TimerEvent: {}
+[3.319721] (-) TimerEvent: {}
+[3.420075] (-) TimerEvent: {}
+[3.520407] (-) TimerEvent: {}
+[3.620726] (-) TimerEvent: {}
+[3.721040] (-) TimerEvent: {}
+[3.821376] (-) TimerEvent: {}
+[3.921743] (-) TimerEvent: {}
+[4.022203] (-) TimerEvent: {}
+[4.122585] (-) TimerEvent: {}
+[4.222967] (-) TimerEvent: {}
+[4.323302] (-) TimerEvent: {}
+[4.423677] (-) TimerEvent: {}
+[4.524043] (-) TimerEvent: {}
+[4.624491] (-) TimerEvent: {}
+[4.724962] (-) TimerEvent: {}
+[4.825318] (-) TimerEvent: {}
+[4.925688] (-) TimerEvent: {}
+[5.026030] (-) TimerEvent: {}
+[5.126371] (-) TimerEvent: {}
+[5.226658] (-) TimerEvent: {}
+[5.327065] (-) TimerEvent: {}
+[5.427667] (-) TimerEvent: {}
+[5.527995] (-) TimerEvent: {}
+[5.628350] (-) TimerEvent: {}
+[5.728643] (-) TimerEvent: {}
+[5.829010] (-) TimerEvent: {}
+[5.929356] (-) TimerEvent: {}
+[6.029642] (-) TimerEvent: {}
+[6.129993] (-) TimerEvent: {}
+[6.230430] (-) TimerEvent: {}
+[6.330788] (-) TimerEvent: {}
+[6.431126] (-) TimerEvent: {}
+[6.531410] (-) TimerEvent: {}
+[6.631753] (-) TimerEvent: {}
+[6.732032] (-) TimerEvent: {}
+[6.832378] (-) TimerEvent: {}
+[6.932716] (-) TimerEvent: {}
+[7.033093] (-) TimerEvent: {}
+[7.133413] (-) TimerEvent: {}
+[7.233697] (-) TimerEvent: {}
+[7.334004] (-) TimerEvent: {}
+[7.434286] (-) TimerEvent: {}
+[7.534580] (-) TimerEvent: {}
+[7.634999] (-) TimerEvent: {}
+[7.735348] (-) TimerEvent: {}
+[7.835644] (-) TimerEvent: {}
+[7.935972] (-) TimerEvent: {}
+[8.036256] (-) TimerEvent: {}
+[8.136568] (-) TimerEvent: {}
+[8.236833] (-) TimerEvent: {}
+[8.337152] (-) TimerEvent: {}
+[8.437490] (-) TimerEvent: {}
+[8.537793] (-) TimerEvent: {}
+[8.638066] (-) TimerEvent: {}
+[8.738375] (-) TimerEvent: {}
+[8.838635] (-) TimerEvent: {}
+[8.938950] (-) TimerEvent: {}
+[9.039442] (-) TimerEvent: {}
+[9.139930] (-) TimerEvent: {}
+[9.240268] (-) TimerEvent: {}
+[9.340531] (-) TimerEvent: {}
+[9.440789] (-) TimerEvent: {}
+[9.541044] (-) TimerEvent: {}
+[9.641298] (-) TimerEvent: {}
+[9.742185] (-) TimerEvent: {}
+[9.842605] (-) TimerEvent: {}
+[9.942890] (-) TimerEvent: {}
+[10.043238] (-) TimerEvent: {}
+[10.143463] (-) TimerEvent: {}
+[10.243806] (-) TimerEvent: {}
+[10.344056] (-) TimerEvent: {}
+[10.444407] (-) TimerEvent: {}
+[10.544664] (-) TimerEvent: {}
+[10.645069] (-) TimerEvent: {}
+[10.745474] (-) TimerEvent: {}
+[10.845743] (-) TimerEvent: {}
+[10.946033] (-) TimerEvent: {}
+[11.046421] (-) TimerEvent: {}
+[11.146674] (-) TimerEvent: {}
+[11.246969] (-) TimerEvent: {}
+[11.347298] (-) TimerEvent: {}
+[11.447592] (-) TimerEvent: {}
+[11.547841] (-) TimerEvent: {}
+[11.648109] (-) TimerEvent: {}
+[11.748378] (-) TimerEvent: {}
+[11.848728] (-) TimerEvent: {}
+[11.949180] (-) TimerEvent: {}
+[12.049528] (-) TimerEvent: {}
+[12.149762] (-) TimerEvent: {}
+[12.250098] (-) TimerEvent: {}
+[12.350377] (-) TimerEvent: {}
+[12.450646] (-) TimerEvent: {}
+[12.551004] (-) TimerEvent: {}
+[12.651361] (-) TimerEvent: {}
+[12.751664] (-) TimerEvent: {}
+[12.852042] (-) TimerEvent: {}
+[12.952355] (-) TimerEvent: {}
+[13.052589] (-) TimerEvent: {}
+[13.152822] (-) TimerEvent: {}
+[13.253079] (-) TimerEvent: {}
+[13.353319] (-) TimerEvent: {}
+[13.453551] (-) TimerEvent: {}
+[13.553857] (-) TimerEvent: {}
+[13.654196] (-) TimerEvent: {}
+[13.754542] (-) TimerEvent: {}
+[13.854802] (-) TimerEvent: {}
+[13.955102] (-) TimerEvent: {}
+[14.055441] (-) TimerEvent: {}
+[14.155708] (-) TimerEvent: {}
+[14.256083] (-) TimerEvent: {}
+[14.356349] (-) TimerEvent: {}
+[14.456646] (-) TimerEvent: {}
+[14.556940] (-) TimerEvent: {}
+[14.657313] (-) TimerEvent: {}
+[14.757614] (-) TimerEvent: {}
+[14.857916] (-) TimerEvent: {}
+[14.958168] (-) TimerEvent: {}
+[15.058473] (-) TimerEvent: {}
+[15.158758] (-) TimerEvent: {}
+[15.259143] (-) TimerEvent: {}
+[15.359503] (-) TimerEvent: {}
+[15.459806] (-) TimerEvent: {}
+[15.560188] (-) TimerEvent: {}
+[15.660976] (-) TimerEvent: {}
+[15.761398] (-) TimerEvent: {}
+[15.861671] (-) TimerEvent: {}
+[15.961923] (-) TimerEvent: {}
+[16.062180] (-) TimerEvent: {}
+[16.162517] (-) TimerEvent: {}
+[16.262837] (-) TimerEvent: {}
+[16.363070] (-) TimerEvent: {}
+[16.463414] (-) TimerEvent: {}
+[16.563654] (-) TimerEvent: {}
+[16.663947] (-) TimerEvent: {}
+[16.764268] (-) TimerEvent: {}
+[16.864493] (-) TimerEvent: {}
+[16.964743] (-) TimerEvent: {}
+[17.064994] (-) TimerEvent: {}
+[17.165320] (-) TimerEvent: {}
+[17.265561] (-) TimerEvent: {}
+[17.365834] (-) TimerEvent: {}
+[17.466080] (-) TimerEvent: {}
+[17.566491] (-) TimerEvent: {}
+[17.666750] (-) TimerEvent: {}
+[17.766952] (-) TimerEvent: {}
+[17.867283] (-) TimerEvent: {}
+[17.967498] (-) TimerEvent: {}
+[18.067747] (-) TimerEvent: {}
+[18.167995] (-) TimerEvent: {}
+[18.268328] (-) TimerEvent: {}
+[18.337029] (ov_core_wheel) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:341\x1b[m\x1b[K,\n'}
+[18.337169] (ov_core_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[18.337202] (ov_core_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Eigen:1\x1b[m\x1b[K,\n'}
+[18.337226] (ov_core_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/utils/opencv_yaml_parse.h:25\x1b[m\x1b[K,\n'}
+[18.337249] (ov_core_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/feat/FeatureInitializerOptions.h:25\x1b[m\x1b[K,\n'}
+[18.337271] (ov_core_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/feat/FeatureInitializer.h:27\x1b[m\x1b[K,\n'}
+[18.337295] (ov_core_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/feat/FeatureInitializer.cpp:22\x1b[m\x1b[K:\n'}
+[18.337316] (ov_core_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kstatic void Eigen::internal::trmv_selector<Mode, 1>::run(const Lhs&, const Rhs&, Dest&, const typename Dest::Scalar&) [with Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Block<Eigen::Matrix<double, -1, -1>, -1, -1, false>, -1, -1, false> >; Rhs = Eigen::Transpose<const Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 1, -1> >, const Eigen::Transpose<const Eigen::Block<const Eigen::Block<const Eigen::Block<Eigen::Matrix<double, -1, -1>, -1, -1, false>, -1, 1, true>, -1, 1, false> > > >; Dest = Eigen::Transpose<Eigen::Block<Eigen::Block<Eigen::Matrix<double, -1, -1, 1, -1, -1>, 1, -1, true>, 1, -1, false> >; int Mode = 6]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[18.337345] (ov_core_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:332:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kresult\x1b[m\x1b[K\xe2\x80\x99 may be used uninitialized [\x1b[01;35m\x1b[K-Wmaybe-uninitialized\x1b[m\x1b[K]\n'}
+[18.337369] (ov_core_wheel) StderrLine: {'line': b'  327 |     \x1b[01;35m\x1b[Kinternal::triangular_matrix_vector_product\x1b[m\x1b[K\n'}
+[18.337389] (ov_core_wheel) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337409] (ov_core_wheel) StderrLine: {'line': b'  328 | \x1b[01;35m\x1b[K      <Index,Mode,\x1b[m\x1b[K\n'}
+[18.337429] (ov_core_wheel) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337450] (ov_core_wheel) StderrLine: {'line': b'  329 | \x1b[01;35m\x1b[K       LhsScalar, LhsBlasTraits::NeedToConjugate,\x1b[m\x1b[K\n'}
+[18.337469] (ov_core_wheel) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337488] (ov_core_wheel) StderrLine: {'line': b'  330 | \x1b[01;35m\x1b[K       RhsScalar, RhsBlasTraits::NeedToConjugate,\x1b[m\x1b[K\n'}
+[18.337508] (ov_core_wheel) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337527] (ov_core_wheel) StderrLine: {'line': b'  331 | \x1b[01;35m\x1b[K       RowMajor>\x1b[m\x1b[K\n'}
+[18.337546] (ov_core_wheel) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337565] (ov_core_wheel) StderrLine: {'line': b'  332 | \x1b[01;35m\x1b[K      ::run(actualLhs.rows(),actualLhs.cols(),\x1b[m\x1b[K\n'}
+[18.337584] (ov_core_wheel) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337604] (ov_core_wheel) StderrLine: {'line': b'  333 | \x1b[01;35m\x1b[K            actualLhs.data(),actualLhs.outerStride(),\x1b[m\x1b[K\n'}
+[18.337622] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337642] (ov_core_wheel) StderrLine: {'line': b'  334 | \x1b[01;35m\x1b[K            actualRhsPtr,1,\x1b[m\x1b[K\n'}
+[18.337661] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337681] (ov_core_wheel) StderrLine: {'line': b'  335 | \x1b[01;35m\x1b[K            dest.data(),dest.innerStride(),\x1b[m\x1b[K\n'}
+[18.337700] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337719] (ov_core_wheel) StderrLine: {'line': b'  336 | \x1b[01;35m\x1b[K            actualAlpha)\x1b[m\x1b[K;\n'}
+[18.337738] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.337757] (ov_core_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:105:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kby argument 5 of type \xe2\x80\x98\x1b[01m\x1b[Kconst double*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kstatic void Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::run(Index, Index, const LhsScalar*, Index, const RhsScalar*, Index, Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::ResScalar*, Index, const ResScalar&) [with Index = long int; int Mode = 6; LhsScalar = double; bool ConjLhs = false; RhsScalar = double; bool ConjRhs = false; int Version = 0]\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[18.337781] (ov_core_wheel) StderrLine: {'line': b'  105 | EIGEN_DONT_INLINE void \x1b[01;36m\x1b[Ktriangular_matrix_vector_product<Index,Mode,LhsScalar,ConjLhs,RhsScalar,ConjRhs,RowMajor,Version>\x1b[m\x1b[K\n'}
+[18.337801] (ov_core_wheel) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.368416] (-) TimerEvent: {}
+[18.468639] (-) TimerEvent: {}
+[18.568853] (-) TimerEvent: {}
+[18.669099] (-) TimerEvent: {}
+[18.769464] (-) TimerEvent: {}
+[18.869722] (-) TimerEvent: {}
+[18.969964] (-) TimerEvent: {}
+[19.070174] (-) TimerEvent: {}
+[19.170453] (-) TimerEvent: {}
+[19.270774] (-) TimerEvent: {}
+[19.371037] (-) TimerEvent: {}
+[19.471397] (-) TimerEvent: {}
+[19.571668] (-) TimerEvent: {}
+[19.672028] (-) TimerEvent: {}
+[19.772270] (-) TimerEvent: {}
+[19.872473] (-) TimerEvent: {}
+[19.972680] (-) TimerEvent: {}
+[20.072908] (-) TimerEvent: {}
+[20.173143] (-) TimerEvent: {}
+[20.273429] (-) TimerEvent: {}
+[20.373662] (-) TimerEvent: {}
+[20.473922] (-) TimerEvent: {}
+[20.574198] (-) TimerEvent: {}
+[20.674538] (-) TimerEvent: {}
+[20.774851] (-) TimerEvent: {}
+[20.875068] (-) TimerEvent: {}
+[20.975438] (-) TimerEvent: {}
+[21.075689] (-) TimerEvent: {}
+[21.176047] (-) TimerEvent: {}
+[21.276300] (-) TimerEvent: {}
+[21.376627] (-) TimerEvent: {}
+[21.476874] (-) TimerEvent: {}
+[21.577126] (-) TimerEvent: {}
+[21.677441] (-) TimerEvent: {}
+[21.777752] (-) TimerEvent: {}
+[21.877997] (-) TimerEvent: {}
+[21.978252] (-) TimerEvent: {}
+[22.078470] (-) TimerEvent: {}
+[22.178774] (-) TimerEvent: {}
+[22.279133] (-) TimerEvent: {}
+[22.379467] (-) TimerEvent: {}
+[22.479751] (-) TimerEvent: {}
+[22.580005] (-) TimerEvent: {}
+[22.680394] (-) TimerEvent: {}
+[22.780645] (-) TimerEvent: {}
+[22.880960] (-) TimerEvent: {}
+[22.981248] (-) TimerEvent: {}
+[23.081501] (-) TimerEvent: {}
+[23.181800] (-) TimerEvent: {}
+[23.282121] (-) TimerEvent: {}
+[23.382457] (-) TimerEvent: {}
+[23.482710] (-) TimerEvent: {}
+[23.582957] (-) TimerEvent: {}
+[23.683317] (-) TimerEvent: {}
+[23.783624] (-) TimerEvent: {}
+[23.883930] (-) TimerEvent: {}
+[23.984190] (-) TimerEvent: {}
+[24.084446] (-) TimerEvent: {}
+[24.184713] (-) TimerEvent: {}
+[24.284973] (-) TimerEvent: {}
+[24.385236] (-) TimerEvent: {}
+[24.485485] (-) TimerEvent: {}
+[24.557135] (ov_core_wheel) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX shared library libov_core_wheel_lib.so\x1b[0m\n'}
+[24.585596] (-) TimerEvent: {}
+[24.685854] (-) TimerEvent: {}
+[24.786162] (-) TimerEvent: {}
+[24.886463] (-) TimerEvent: {}
+[24.986763] (-) TimerEvent: {}
+[25.087068] (-) TimerEvent: {}
+[25.187445] (-) TimerEvent: {}
+[25.287657] (-) TimerEvent: {}
+[25.387914] (-) TimerEvent: {}
+[25.451346] (ov_core_wheel) StdoutLine: {'line': b'[ 78%] Built target ov_core_wheel_lib\n'}
+[25.467312] (ov_core_wheel) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding CXX object CMakeFiles/test_webcam.dir/src/test_webcam.cpp.o\x1b[0m\n'}
+[25.467846] (ov_core_wheel) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding CXX object CMakeFiles/test_profile.dir/src/test_profile.cpp.o\x1b[0m\n'}
+[25.488035] (-) TimerEvent: {}
+[25.588289] (-) TimerEvent: {}
+[25.688544] (-) TimerEvent: {}
+[25.788799] (-) TimerEvent: {}
+[25.889049] (-) TimerEvent: {}
+[25.989368] (-) TimerEvent: {}
+[26.089632] (-) TimerEvent: {}
+[26.189948] (-) TimerEvent: {}
+[26.290274] (-) TimerEvent: {}
+[26.390570] (-) TimerEvent: {}
+[26.490897] (-) TimerEvent: {}
+[26.591247] (-) TimerEvent: {}
+[26.691508] (-) TimerEvent: {}
+[26.791761] (-) TimerEvent: {}
+[26.892078] (-) TimerEvent: {}
+[26.992340] (-) TimerEvent: {}
+[27.092598] (-) TimerEvent: {}
+[27.192896] (-) TimerEvent: {}
+[27.293259] (-) TimerEvent: {}
+[27.393513] (-) TimerEvent: {}
+[27.493819] (-) TimerEvent: {}
+[27.594119] (-) TimerEvent: {}
+[27.694559] (-) TimerEvent: {}
+[27.794856] (-) TimerEvent: {}
+[27.895160] (-) TimerEvent: {}
+[27.995425] (-) TimerEvent: {}
+[28.095677] (-) TimerEvent: {}
+[28.195951] (-) TimerEvent: {}
+[28.296350] (-) TimerEvent: {}
+[28.396617] (-) TimerEvent: {}
+[28.496876] (-) TimerEvent: {}
+[28.597128] (-) TimerEvent: {}
+[28.697388] (-) TimerEvent: {}
+[28.797642] (-) TimerEvent: {}
+[28.897893] (-) TimerEvent: {}
+[28.998268] (-) TimerEvent: {}
+[29.098531] (-) TimerEvent: {}
+[29.198876] (-) TimerEvent: {}
+[29.299329] (-) TimerEvent: {}
+[29.399602] (-) TimerEvent: {}
+[29.499959] (-) TimerEvent: {}
+[29.600350] (-) TimerEvent: {}
+[29.700608] (-) TimerEvent: {}
+[29.800863] (-) TimerEvent: {}
+[29.901199] (-) TimerEvent: {}
+[30.001534] (-) TimerEvent: {}
+[30.101773] (-) TimerEvent: {}
+[30.202097] (-) TimerEvent: {}
+[30.302371] (-) TimerEvent: {}
+[30.402623] (-) TimerEvent: {}
+[30.502982] (-) TimerEvent: {}
+[30.603212] (-) TimerEvent: {}
+[30.703470] (-) TimerEvent: {}
+[30.803772] (-) TimerEvent: {}
+[30.904005] (-) TimerEvent: {}
+[31.004336] (-) TimerEvent: {}
+[31.104564] (-) TimerEvent: {}
+[31.204837] (-) TimerEvent: {}
+[31.305046] (-) TimerEvent: {}
+[31.405318] (-) TimerEvent: {}
+[31.505589] (-) TimerEvent: {}
+[31.605865] (-) TimerEvent: {}
+[31.706179] (-) TimerEvent: {}
+[31.806429] (-) TimerEvent: {}
+[31.906639] (-) TimerEvent: {}
+[32.006950] (-) TimerEvent: {}
+[32.107271] (-) TimerEvent: {}
+[32.207508] (-) TimerEvent: {}
+[32.307800] (-) TimerEvent: {}
+[32.408071] (-) TimerEvent: {}
+[32.508401] (-) TimerEvent: {}
+[32.608621] (-) TimerEvent: {}
+[32.708945] (-) TimerEvent: {}
+[32.809212] (-) TimerEvent: {}
+[32.870386] (ov_core_wheel) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking CXX executable test_webcam\x1b[0m\n'}
+[32.909420] (-) TimerEvent: {}
+[33.009678] (-) TimerEvent: {}
+[33.109925] (-) TimerEvent: {}
+[33.210287] (-) TimerEvent: {}
+[33.286877] (ov_core_wheel) StdoutLine: {'line': b'[ 94%] Built target test_webcam\n'}
+[33.310401] (-) TimerEvent: {}
+[33.410601] (-) TimerEvent: {}
+[33.510867] (-) TimerEvent: {}
+[33.611187] (-) TimerEvent: {}
+[33.711445] (-) TimerEvent: {}
+[33.811738] (-) TimerEvent: {}
+[33.912202] (-) TimerEvent: {}
+[34.012529] (-) TimerEvent: {}
+[34.112906] (-) TimerEvent: {}
+[34.213259] (-) TimerEvent: {}
+[34.313728] (-) TimerEvent: {}
+[34.413991] (-) TimerEvent: {}
+[34.514376] (-) TimerEvent: {}
+[34.614621] (-) TimerEvent: {}
+[34.714958] (-) TimerEvent: {}
+[34.815298] (-) TimerEvent: {}
+[34.915629] (-) TimerEvent: {}
+[35.015851] (-) TimerEvent: {}
+[35.116136] (-) TimerEvent: {}
+[35.216439] (-) TimerEvent: {}
+[35.316700] (-) TimerEvent: {}
+[35.417001] (-) TimerEvent: {}
+[35.517322] (-) TimerEvent: {}
+[35.617578] (-) TimerEvent: {}
+[35.717859] (-) TimerEvent: {}
+[35.818095] (-) TimerEvent: {}
+[35.918431] (-) TimerEvent: {}
+[36.018648] (-) TimerEvent: {}
+[36.118940] (-) TimerEvent: {}
+[36.219191] (-) TimerEvent: {}
+[36.319405] (-) TimerEvent: {}
+[36.419631] (-) TimerEvent: {}
+[36.519869] (-) TimerEvent: {}
+[36.620194] (-) TimerEvent: {}
+[36.720544] (-) TimerEvent: {}
+[36.820770] (-) TimerEvent: {}
+[36.921035] (-) TimerEvent: {}
+[37.021384] (-) TimerEvent: {}
+[37.121601] (-) TimerEvent: {}
+[37.221850] (-) TimerEvent: {}
+[37.322070] (-) TimerEvent: {}
+[37.422414] (-) TimerEvent: {}
+[37.522657] (-) TimerEvent: {}
+[37.622921] (-) TimerEvent: {}
+[37.723250] (-) TimerEvent: {}
+[37.823462] (-) TimerEvent: {}
+[37.923671] (-) TimerEvent: {}
+[38.023925] (-) TimerEvent: {}
+[38.124308] (-) TimerEvent: {}
+[38.224742] (-) TimerEvent: {}
+[38.324979] (-) TimerEvent: {}
+[38.425245] (-) TimerEvent: {}
+[38.525454] (-) TimerEvent: {}
+[38.625698] (-) TimerEvent: {}
+[38.725946] (-) TimerEvent: {}
+[38.779074] (ov_core_wheel) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:341\x1b[m\x1b[K,\n'}
+[38.779191] (ov_core_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[38.779229] (ov_core_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_core/src/test_profile.cpp:27\x1b[m\x1b[K:\n'}
+[38.779255] (ov_core_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kstatic void Eigen::internal::trmv_selector<Mode, 1>::run(const Lhs&, const Rhs&, Dest&, const typename Dest::Scalar&) [with Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Block<Eigen::Matrix<double, -1, -1>, -1, -1, false>, -1, -1, false> >; Rhs = Eigen::Transpose<const Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<double, double>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<double>, const Eigen::Matrix<double, 1, -1> >, const Eigen::Transpose<const Eigen::Block<const Eigen::Block<const Eigen::Block<Eigen::Matrix<double, -1, -1>, -1, -1, false>, -1, 1, true>, -1, 1, false> > > >; Dest = Eigen::Transpose<Eigen::Block<Eigen::Block<Eigen::Matrix<double, -1, -1, 1, -1, -1>, 1, -1, true>, 1, -1, false> >; int Mode = 6]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[38.779288] (ov_core_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:332:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kresult\x1b[m\x1b[K\xe2\x80\x99 may be used uninitialized [\x1b[01;35m\x1b[K-Wmaybe-uninitialized\x1b[m\x1b[K]\n'}
+[38.779313] (ov_core_wheel) StderrLine: {'line': b'  327 |     \x1b[01;35m\x1b[Kinternal::triangular_matrix_vector_product\x1b[m\x1b[K\n'}
+[38.779335] (ov_core_wheel) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779355] (ov_core_wheel) StderrLine: {'line': b'  328 | \x1b[01;35m\x1b[K      <Index,Mode,\x1b[m\x1b[K\n'}
+[38.779375] (ov_core_wheel) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779394] (ov_core_wheel) StderrLine: {'line': b'  329 | \x1b[01;35m\x1b[K       LhsScalar, LhsBlasTraits::NeedToConjugate,\x1b[m\x1b[K\n'}
+[38.779416] (ov_core_wheel) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779439] (ov_core_wheel) StderrLine: {'line': b'  330 | \x1b[01;35m\x1b[K       RhsScalar, RhsBlasTraits::NeedToConjugate,\x1b[m\x1b[K\n'}
+[38.779457] (ov_core_wheel) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779477] (ov_core_wheel) StderrLine: {'line': b'  331 | \x1b[01;35m\x1b[K       RowMajor>\x1b[m\x1b[K\n'}
+[38.779495] (ov_core_wheel) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779513] (ov_core_wheel) StderrLine: {'line': b'  332 | \x1b[01;35m\x1b[K      ::run(actualLhs.rows(),actualLhs.cols(),\x1b[m\x1b[K\n'}
+[38.779532] (ov_core_wheel) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779551] (ov_core_wheel) StderrLine: {'line': b'  333 | \x1b[01;35m\x1b[K            actualLhs.data(),actualLhs.outerStride(),\x1b[m\x1b[K\n'}
+[38.779571] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779591] (ov_core_wheel) StderrLine: {'line': b'  334 | \x1b[01;35m\x1b[K            actualRhsPtr,1,\x1b[m\x1b[K\n'}
+[38.779610] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779630] (ov_core_wheel) StderrLine: {'line': b'  335 | \x1b[01;35m\x1b[K            dest.data(),dest.innerStride(),\x1b[m\x1b[K\n'}
+[38.779648] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779667] (ov_core_wheel) StderrLine: {'line': b'  336 | \x1b[01;35m\x1b[K            actualAlpha)\x1b[m\x1b[K;\n'}
+[38.779686] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.779705] (ov_core_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:105:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kby argument 5 of type \xe2\x80\x98\x1b[01m\x1b[Kconst double*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kstatic void Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::run(Index, Index, const LhsScalar*, Index, const RhsScalar*, Index, Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::ResScalar*, Index, const ResScalar&) [with Index = long int; int Mode = 6; LhsScalar = double; bool ConjLhs = false; RhsScalar = double; bool ConjRhs = false; int Version = 0]\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[38.779729] (ov_core_wheel) StderrLine: {'line': b'  105 | EIGEN_DONT_INLINE void \x1b[01;36m\x1b[Ktriangular_matrix_vector_product<Index,Mode,LhsScalar,ConjLhs,RhsScalar,ConjRhs,RowMajor,Version>\x1b[m\x1b[K\n'}
+[38.779748] (ov_core_wheel) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[38.826070] (-) TimerEvent: {}
+[38.926335] (-) TimerEvent: {}
+[39.026627] (-) TimerEvent: {}
+[39.126856] (-) TimerEvent: {}
+[39.227216] (-) TimerEvent: {}
+[39.327437] (-) TimerEvent: {}
+[39.427764] (-) TimerEvent: {}
+[39.528182] (-) TimerEvent: {}
+[39.628464] (-) TimerEvent: {}
+[39.728784] (-) TimerEvent: {}
+[39.829013] (-) TimerEvent: {}
+[39.929342] (-) TimerEvent: {}
+[40.029577] (-) TimerEvent: {}
+[40.129850] (-) TimerEvent: {}
+[40.230098] (-) TimerEvent: {}
+[40.330418] (-) TimerEvent: {}
+[40.430643] (-) TimerEvent: {}
+[40.530894] (-) TimerEvent: {}
+[40.631124] (-) TimerEvent: {}
+[40.731369] (-) TimerEvent: {}
+[40.831578] (-) TimerEvent: {}
+[40.931815] (-) TimerEvent: {}
+[41.032068] (-) TimerEvent: {}
+[41.132734] (-) TimerEvent: {}
+[41.233089] (-) TimerEvent: {}
+[41.333436] (-) TimerEvent: {}
+[41.433654] (-) TimerEvent: {}
+[41.533862] (-) TimerEvent: {}
+[41.634126] (-) TimerEvent: {}
+[41.734437] (-) TimerEvent: {}
+[41.834706] (-) TimerEvent: {}
+[41.935009] (-) TimerEvent: {}
+[42.035298] (-) TimerEvent: {}
+[42.135522] (-) TimerEvent: {}
+[42.235776] (-) TimerEvent: {}
+[42.336025] (-) TimerEvent: {}
+[42.436363] (-) TimerEvent: {}
+[42.536624] (-) TimerEvent: {}
+[42.636846] (-) TimerEvent: {}
+[42.737115] (-) TimerEvent: {}
+[42.837466] (-) TimerEvent: {}
+[42.937715] (-) TimerEvent: {}
+[43.037930] (-) TimerEvent: {}
+[43.138175] (-) TimerEvent: {}
+[43.238379] (-) TimerEvent: {}
+[43.338586] (-) TimerEvent: {}
+[43.438836] (-) TimerEvent: {}
+[43.539093] (-) TimerEvent: {}
+[43.637585] (ov_core_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kstatic void Eigen::internal::trmv_selector<Mode, 1>::run(const Lhs&, const Rhs&, Dest&, const typename Dest::Scalar&) [with Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Block<Eigen::Matrix<float, -1, -1>, -1, -1, false>, -1, -1, false> >; Rhs = Eigen::Transpose<const Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<float, float>, const Eigen::CwiseNullaryOp<Eigen::internal::scalar_constant_op<float>, const Eigen::Matrix<float, 1, -1> >, const Eigen::Transpose<const Eigen::Block<const Eigen::Block<const Eigen::Block<Eigen::Matrix<float, -1, -1>, -1, -1, false>, -1, 1, true>, -1, 1, false> > > >; Dest = Eigen::Transpose<Eigen::Block<Eigen::Block<Eigen::Matrix<float, -1, -1, 1, -1, -1>, 1, -1, true>, 1, -1, false> >; int Mode = 6]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[43.637771] (ov_core_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:332:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kresult\x1b[m\x1b[K\xe2\x80\x99 may be used uninitialized [\x1b[01;35m\x1b[K-Wmaybe-uninitialized\x1b[m\x1b[K]\n'}
+[43.637807] (ov_core_wheel) StderrLine: {'line': b'  327 |     \x1b[01;35m\x1b[Kinternal::triangular_matrix_vector_product\x1b[m\x1b[K\n'}
+[43.637832] (ov_core_wheel) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.637854] (ov_core_wheel) StderrLine: {'line': b'  328 | \x1b[01;35m\x1b[K      <Index,Mode,\x1b[m\x1b[K\n'}
+[43.637877] (ov_core_wheel) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.637897] (ov_core_wheel) StderrLine: {'line': b'  329 | \x1b[01;35m\x1b[K       LhsScalar, LhsBlasTraits::NeedToConjugate,\x1b[m\x1b[K\n'}
+[43.637919] (ov_core_wheel) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.637941] (ov_core_wheel) StderrLine: {'line': b'  330 | \x1b[01;35m\x1b[K       RhsScalar, RhsBlasTraits::NeedToConjugate,\x1b[m\x1b[K\n'}
+[43.637962] (ov_core_wheel) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.637982] (ov_core_wheel) StderrLine: {'line': b'  331 | \x1b[01;35m\x1b[K       RowMajor>\x1b[m\x1b[K\n'}
+[43.638002] (ov_core_wheel) StderrLine: {'line': b'      |        \x1b[01;35m\x1b[K~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.638021] (ov_core_wheel) StderrLine: {'line': b'  332 | \x1b[01;35m\x1b[K      ::run(actualLhs.rows(),actualLhs.cols(),\x1b[m\x1b[K\n'}
+[43.638041] (ov_core_wheel) StderrLine: {'line': b'      |       \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.638060] (ov_core_wheel) StderrLine: {'line': b'  333 | \x1b[01;35m\x1b[K            actualLhs.data(),actualLhs.outerStride(),\x1b[m\x1b[K\n'}
+[43.638082] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.638102] (ov_core_wheel) StderrLine: {'line': b'  334 | \x1b[01;35m\x1b[K            actualRhsPtr,1,\x1b[m\x1b[K\n'}
+[43.638122] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.638142] (ov_core_wheel) StderrLine: {'line': b'  335 | \x1b[01;35m\x1b[K            dest.data(),dest.innerStride(),\x1b[m\x1b[K\n'}
+[43.638162] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.638181] (ov_core_wheel) StderrLine: {'line': b'  336 | \x1b[01;35m\x1b[K            actualAlpha)\x1b[m\x1b[K;\n'}
+[43.638202] (ov_core_wheel) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.638221] (ov_core_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h:105:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kby argument 5 of type \xe2\x80\x98\x1b[01m\x1b[Kconst float*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kstatic void Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::run(Index, Index, const LhsScalar*, Index, const RhsScalar*, Index, Eigen::internal::triangular_matrix_vector_product<Index, Mode, LhsScalar, ConjLhs, RhsScalar, ConjRhs, 1, Version>::ResScalar*, Index, const ResScalar&) [with Index = long int; int Mode = 6; LhsScalar = float; bool ConjLhs = false; RhsScalar = float; bool ConjRhs = false; int Version = 0]\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[43.638247] (ov_core_wheel) StderrLine: {'line': b'  105 | EIGEN_DONT_INLINE void \x1b[01;36m\x1b[Ktriangular_matrix_vector_product<Index,Mode,LhsScalar,ConjLhs,RhsScalar,ConjRhs,RowMajor,Version>\x1b[m\x1b[K\n'}
+[43.638269] (ov_core_wheel) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[43.639149] (-) TimerEvent: {}
+[43.739338] (-) TimerEvent: {}
+[43.839550] (-) TimerEvent: {}
+[43.939807] (-) TimerEvent: {}
+[44.040064] (-) TimerEvent: {}
+[44.140391] (-) TimerEvent: {}
+[44.240611] (-) TimerEvent: {}
+[44.340878] (-) TimerEvent: {}
+[44.441145] (-) TimerEvent: {}
+[44.541472] (-) TimerEvent: {}
+[44.641688] (-) TimerEvent: {}
+[44.741929] (-) TimerEvent: {}
+[44.842270] (-) TimerEvent: {}
+[44.942492] (-) TimerEvent: {}
+[45.042737] (-) TimerEvent: {}
+[45.143010] (-) TimerEvent: {}
+[45.243341] (-) TimerEvent: {}
+[45.343561] (-) TimerEvent: {}
+[45.443800] (-) TimerEvent: {}
+[45.544118] (-) TimerEvent: {}
+[45.644363] (-) TimerEvent: {}
+[45.744679] (-) TimerEvent: {}
+[45.844955] (-) TimerEvent: {}
+[45.945171] (-) TimerEvent: {}
+[46.045412] (-) TimerEvent: {}
+[46.145623] (-) TimerEvent: {}
+[46.245947] (-) TimerEvent: {}
+[46.346265] (-) TimerEvent: {}
+[46.446499] (-) TimerEvent: {}
+[46.546788] (-) TimerEvent: {}
+[46.647133] (-) TimerEvent: {}
+[46.747400] (-) TimerEvent: {}
+[46.847680] (-) TimerEvent: {}
+[46.947918] (-) TimerEvent: {}
+[47.048260] (-) TimerEvent: {}
+[47.148676] (-) TimerEvent: {}
+[47.248973] (-) TimerEvent: {}
+[47.349286] (-) TimerEvent: {}
+[47.449536] (-) TimerEvent: {}
+[47.549803] (-) TimerEvent: {}
+[47.650017] (-) TimerEvent: {}
+[47.750233] (-) TimerEvent: {}
+[47.850462] (-) TimerEvent: {}
+[47.950731] (-) TimerEvent: {}
+[48.051090] (-) TimerEvent: {}
+[48.151331] (-) TimerEvent: {}
+[48.251697] (-) TimerEvent: {}
+[48.351966] (-) TimerEvent: {}
+[48.452259] (-) TimerEvent: {}
+[48.552698] (-) TimerEvent: {}
+[48.653176] (-) TimerEvent: {}
+[48.753488] (-) TimerEvent: {}
+[48.853762] (-) TimerEvent: {}
+[48.954029] (-) TimerEvent: {}
+[49.054267] (-) TimerEvent: {}
+[49.154515] (-) TimerEvent: {}
+[49.254849] (-) TimerEvent: {}
+[49.315648] (ov_core_wheel) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable test_profile\x1b[0m\n'}
+[49.355043] (-) TimerEvent: {}
+[49.455389] (-) TimerEvent: {}
+[49.555626] (-) TimerEvent: {}
+[49.655880] (-) TimerEvent: {}
+[49.694242] (ov_core_wheel) StdoutLine: {'line': b'[100%] Built target test_profile\n'}
+[49.702604] (ov_core_wheel) CommandEnded: {'returncode': 0}
+[49.703227] (ov_core_wheel) JobProgress: {'identifier': 'ov_core_wheel', 'progress': 'install'}
+[49.703242] (ov_core_wheel) Command: {'cmd': ['/usr/bin/cmake', '--install', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_core_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[49.708017] (ov_core_wheel) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[49.708108] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/libov_core_wheel_lib.so\n'}
+[49.743570] (ov_core_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/libov_core_wheel_lib.so" to ""\n'}
+[49.743694] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include\n'}
+[49.743883] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types\n'}
+[49.743915] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/Vec.h\n'}
+[49.743939] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/PoseJPL.h\n'}
+[49.743961] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/LandmarkRepresentation.h\n'}
+[49.743982] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/JPLQuat.h\n'}
+[49.744033] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/Landmark.h\n'}
+[49.744076] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/IMU.h\n'}
+[49.744224] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/types/Type.h\n'}
+[49.744252] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cam\n'}
+[49.744397] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cam/CamBase.h\n'}
+[49.744462] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cam/CamRadtan.h\n'}
+[49.744507] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cam/CamEqui.h\n'}
+[49.744557] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cpi\n'}
+[49.744583] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cpi/CpiV2.h\n'}
+[49.744607] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cpi/CpiV1.h\n'}
+[49.744642] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/cpi/CpiBase.h\n'}
+[49.744683] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat\n'}
+[49.744716] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/FeatureHelper.h\n'}
+[49.744840] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/Feature.h\n'}
+[49.744886] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/FeatureInitializer.h\n'}
+[49.744928] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/FeatureInitializerOptions.h\n'}
+[49.744968] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/feat/FeatureDatabase.h\n'}
+[49.745020] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/sim\n'}
+[49.745058] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/sim/BsplineSE3.h\n'}
+[49.745099] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils\n'}
+[49.745138] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/quat_ops.h\n'}
+[49.745185] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/print.h\n'}
+[49.745239] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/colors.h\n'}
+[49.745276] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/opencv_yaml_parse.h\n'}
+[49.745345] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/dataset_reader.h\n'}
+[49.745500] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/opencv_lambda_body.h\n'}
+[49.745542] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/utils/sensor_data.h\n'}
+[49.745586] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track\n'}
+[49.745622] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/Grider_GRID.h\n'}
+[49.745661] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/Grider_FAST.h\n'}
+[49.745703] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackSIM.h\n'}
+[49.745743] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackKLT.h\n'}
+[49.745783] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackDescriptor.h\n'}
+[49.745832] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackBase.h\n'}
+[49.745888] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/track/TrackAruco.h\n'}
+[49.745934] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/plot\n'}
+[49.745970] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/include/plot/matplotlibcpp.h\n'}
+[49.746387] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/library_path.sh\n'}
+[49.746442] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/library_path.dsv\n'}
+[49.746521] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/ov_core_wheel/test_webcam\n'}
+[49.750701] (ov_core_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/ov_core_wheel/test_webcam" to ""\n'}
+[49.750807] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/ov_core_wheel/test_profile\n'}
+[49.756060] (-) TimerEvent: {}
+[49.765427] (ov_core_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib/ov_core_wheel/test_profile" to ""\n'}
+[49.765751] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ament_index/resource_index/package_run_dependencies/ov_core_wheel\n'}
+[49.765932] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ament_index/resource_index/parent_prefix_path/ov_core_wheel\n'}
+[49.766009] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/ament_prefix_path.sh\n'}
+[49.766064] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/ament_prefix_path.dsv\n'}
+[49.766116] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/path.sh\n'}
+[49.766177] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/environment/path.dsv\n'}
+[49.766227] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/local_setup.bash\n'}
+[49.766288] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/local_setup.sh\n'}
+[49.766348] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/local_setup.zsh\n'}
+[49.766398] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/local_setup.dsv\n'}
+[49.766447] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.dsv\n'}
+[49.766498] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ament_index/resource_index/packages/ov_core_wheel\n'}
+[49.766548] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[49.766598] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[49.766648] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake/ov_core_wheelConfig.cmake\n'}
+[49.766701] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake/ov_core_wheelConfig-version.cmake\n'}
+[49.766750] (ov_core_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/package.xml\n'}
+[49.767563] (ov_core_wheel) CommandEnded: {'returncode': 0}
+[49.777270] (ov_core_wheel) JobEnded: {'identifier': 'ov_core_wheel', 'rc': 0}
+[49.777886] (ov_init_wheel) JobStarted: {'identifier': 'ov_init_wheel'}
+[49.780298] (ov_eval_wheel) JobStarted: {'identifier': 'ov_eval_wheel'}
+[49.783383] (ov_init_wheel) JobProgress: {'identifier': 'ov_init_wheel', 'progress': 'cmake'}
+[49.783672] (ov_init_wheel) Command: {'cmd': ['/usr/bin/cmake', '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_init', '-DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[49.785480] (ov_eval_wheel) JobProgress: {'identifier': 'ov_eval_wheel', 'progress': 'cmake'}
+[49.785777] (ov_eval_wheel) Command: {'cmd': ['/usr/bin/cmake', '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_eval', '-DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[49.825644] (ov_eval_wheel) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[49.826977] (ov_init_wheel) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[49.856260] (-) TimerEvent: {}
+[49.860268] (ov_init_wheel) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[49.863665] (ov_eval_wheel) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[49.864786] (ov_init_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[49.867979] (ov_eval_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[49.915466] (ov_init_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[49.915607] (ov_eval_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[49.918938] (ov_init_wheel) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[49.919123] (ov_init_wheel) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[49.919307] (ov_eval_wheel) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[49.919453] (ov_init_wheel) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[49.919522] (ov_eval_wheel) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[49.919741] (ov_eval_wheel) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[49.921003] (ov_init_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[49.921394] (ov_eval_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[49.956399] (-) TimerEvent: {}
+[49.976546] (ov_init_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[49.977860] (ov_eval_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[49.980751] (ov_init_wheel) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[49.980884] (ov_init_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[49.981256] (ov_init_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[49.984351] (ov_eval_wheel) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[49.984547] (ov_eval_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[49.984994] (ov_eval_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[49.996700] (ov_init_wheel) StdoutLine: {'line': b'-- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") \n'}
+[50.056515] (-) TimerEvent: {}
+[50.108009] (ov_eval_wheel) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem thread date_time \n'}
+[50.110327] (ov_init_wheel) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem thread date_time \n'}
+[50.113407] (ov_eval_wheel) StdoutLine: {'line': b'-- PYTHON VERSION: 3.10.12\n'}
+[50.113467] (ov_eval_wheel) StdoutLine: {'line': b'-- PYTHON INCLUDE: /usr/include/python3.10\n'}
+[50.113496] (ov_eval_wheel) StdoutLine: {'line': b'-- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[50.113521] (ov_init_wheel) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[50.113819] (ov_init_wheel) StdoutLine: {'line': b'-- Found required Ceres dependency: Eigen version 3.4.0 in /usr/include/eigen3\n'}
+[50.118201] (ov_init_wheel) StdoutLine: {'line': b'-- Found required Ceres dependency: glog\n'}
+[50.118512] (ov_init_wheel) StdoutLine: {'line': b'-- Found required Ceres dependency: gflags\n'}
+[50.119056] (ov_init_wheel) StdoutLine: {'line': b'-- Found Ceres version: 2.0.0 installed in: /usr with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]\n'}
+[50.119087] (ov_init_wheel) StdoutLine: {'line': b'-- OPENCV: 4.5.4 | BOOST: 1.74.0 | CERES: 2.0.0\n'}
+[50.123724] (ov_init_wheel) StdoutLine: {'line': b'-- PYTHON VERSION: 3.10.12\n'}
+[50.123775] (ov_init_wheel) StdoutLine: {'line': b'-- PYTHON INCLUDE: /usr/include/python3.10\n'}
+[50.123818] (ov_init_wheel) StdoutLine: {'line': b'-- PYTHON LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[50.156635] (-) TimerEvent: {}
+[50.210377] (ov_eval_wheel) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[50.226866] (ov_init_wheel) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[50.256703] (-) TimerEvent: {}
+[50.266033] (ov_eval_wheel) StdoutLine: {'line': b'-- ROS *2* version found, building ROS2.cmake\n'}
+[50.276575] (ov_eval_wheel) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[50.280599] (ov_init_wheel) StdoutLine: {'line': b'-- ROS *2* version found, building ROS2.cmake\n'}
+[50.283757] (ov_init_wheel) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[50.302296] (ov_eval_wheel) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[50.305493] (ov_eval_wheel) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[50.310535] (ov_eval_wheel) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[50.310600] (ov_init_wheel) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[50.313483] (ov_init_wheel) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[50.318678] (ov_eval_wheel) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[50.319603] (ov_init_wheel) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[50.329658] (ov_init_wheel) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[50.332462] (ov_eval_wheel) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[50.338478] (ov_init_wheel) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[50.356821] (-) TimerEvent: {}
+[50.358788] (ov_eval_wheel) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[50.360441] (ov_eval_wheel) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.5 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[50.364766] (ov_init_wheel) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[50.366403] (ov_init_wheel) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.5 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[50.372770] (ov_eval_wheel) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[50.378176] (ov_eval_wheel) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[50.378266] (ov_init_wheel) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[50.409139] (ov_eval_wheel) StdoutLine: {'line': b'-- Found ov_core_wheel: 2.7.0 (/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake)\n'}
+[50.415204] (ov_init_wheel) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[50.433293] (ov_init_wheel) StdoutLine: {'line': b'-- Found ov_core_wheel: 2.7.0 (/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake)\n'}
+[50.456906] (-) TimerEvent: {}
+[50.471485] (ov_eval_wheel) StdoutLine: {'line': b'-- Configuring done\n'}
+[50.483482] (ov_init_wheel) StdoutLine: {'line': b'-- Configuring done\n'}
+[50.496191] (ov_eval_wheel) StdoutLine: {'line': b'-- Generating done\n'}
+[50.501448] (ov_init_wheel) StdoutLine: {'line': b'-- Generating done\n'}
+[50.504602] (ov_eval_wheel) StdoutLine: {'line': b'-- Build files have been written to: /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel\n'}
+[50.507577] (ov_init_wheel) StdoutLine: {'line': b'-- Build files have been written to: /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel\n'}
+[50.513111] (ov_eval_wheel) CommandEnded: {'returncode': 0}
+[50.513339] (ov_eval_wheel) JobProgress: {'identifier': 'ov_eval_wheel', 'progress': 'build'}
+[50.513355] (ov_eval_wheel) Command: {'cmd': ['/usr/bin/cmake', '--build', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel', '--', '-j20', '-l20'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[50.514184] (ov_init_wheel) CommandEnded: {'returncode': 0}
+[50.514427] (ov_init_wheel) JobProgress: {'identifier': 'ov_init_wheel', 'progress': 'build'}
+[50.514740] (ov_init_wheel) Command: {'cmd': ['/usr/bin/cmake', '--build', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel', '--', '-j20', '-l20'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[50.552669] (ov_eval_wheel) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object CMakeFiles/ov_eval_wheel_lib.dir/src/dummy.cpp.o\x1b[0m\n'}
+[50.553069] (ov_eval_wheel) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/ov_eval_wheel_lib.dir/src/utils/Loader.cpp.o\x1b[0m\n'}
+[50.553409] (ov_eval_wheel) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/ov_eval_wheel_lib.dir/src/calc/ResultSimulation.cpp.o\x1b[0m\n'}
+[50.553944] (ov_init_wheel) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/ceres/Factor_ImageReprojCalib.cpp.o\x1b[0m\n'}
+[50.554532] (ov_eval_wheel) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/ov_eval_wheel_lib.dir/src/alignment/AlignTrajectory.cpp.o\x1b[0m\n'}
+[50.554680] (ov_eval_wheel) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/ov_eval_wheel_lib.dir/src/calc/ResultTrajectory.cpp.o\x1b[0m\n'}
+[50.554752] (ov_eval_wheel) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/ov_eval_wheel_lib.dir/src/alignment/AlignUtils.cpp.o\x1b[0m\n'}
+[50.555157] (ov_init_wheel) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/ceres/Factor_GenericPrior.cpp.o\x1b[0m\n'}
+[50.555425] (ov_init_wheel) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/init/InertialInitializer.cpp.o\x1b[0m\n'}
+[50.555583] (ov_init_wheel) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/ceres/State_JPLQuatLocal.cpp.o\x1b[0m\n'}
+[50.555983] (ov_init_wheel) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/dummy.cpp.o\x1b[0m\n'}
+[50.556135] (ov_init_wheel) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/dynamic/DynamicInitializer.cpp.o\x1b[0m\n'}
+[50.556290] (ov_init_wheel) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/static/StaticInitializer.cpp.o\x1b[0m\n'}
+[50.556670] (ov_init_wheel) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/ceres/Factor_ImuCPIv1.cpp.o\x1b[0m\n'}
+[50.556971] (-) TimerEvent: {}
+[50.558151] (ov_init_wheel) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/ov_init_wheel_lib.dir/src/sim/SimulatorInit.cpp.o\x1b[0m\n'}
+[50.657107] (-) TimerEvent: {}
+[50.757421] (-) TimerEvent: {}
+[50.857710] (-) TimerEvent: {}
+[50.958089] (-) TimerEvent: {}
+[51.058525] (-) TimerEvent: {}
+[51.158995] (-) TimerEvent: {}
+[51.259373] (-) TimerEvent: {}
+[51.359703] (-) TimerEvent: {}
+[51.460026] (-) TimerEvent: {}
+[51.560326] (-) TimerEvent: {}
+[51.660754] (-) TimerEvent: {}
+[51.762046] (-) TimerEvent: {}
+[51.862502] (-) TimerEvent: {}
+[51.962925] (-) TimerEvent: {}
+[52.063351] (-) TimerEvent: {}
+[52.163692] (-) TimerEvent: {}
+[52.264095] (-) TimerEvent: {}
+[52.364428] (-) TimerEvent: {}
+[52.465444] (-) TimerEvent: {}
+[52.566024] (-) TimerEvent: {}
+[52.666444] (-) TimerEvent: {}
+[52.766757] (-) TimerEvent: {}
+[52.867125] (-) TimerEvent: {}
+[52.967512] (-) TimerEvent: {}
+[53.067877] (-) TimerEvent: {}
+[53.168263] (-) TimerEvent: {}
+[53.270319] (-) TimerEvent: {}
+[53.370881] (-) TimerEvent: {}
+[53.471250] (-) TimerEvent: {}
+[53.571607] (-) TimerEvent: {}
+[53.671927] (-) TimerEvent: {}
+[53.772340] (-) TimerEvent: {}
+[53.873772] (-) TimerEvent: {}
+[53.974241] (-) TimerEvent: {}
+[54.074656] (-) TimerEvent: {}
+[54.175065] (-) TimerEvent: {}
+[54.275523] (-) TimerEvent: {}
+[54.375901] (-) TimerEvent: {}
+[54.476352] (-) TimerEvent: {}
+[54.576878] (-) TimerEvent: {}
+[54.677381] (-) TimerEvent: {}
+[54.777771] (-) TimerEvent: {}
+[54.878137] (-) TimerEvent: {}
+[54.979379] (-) TimerEvent: {}
+[55.079784] (-) TimerEvent: {}
+[55.180143] (-) TimerEvent: {}
+[55.281577] (-) TimerEvent: {}
+[55.382409] (-) TimerEvent: {}
+[55.482882] (-) TimerEvent: {}
+[55.583255] (-) TimerEvent: {}
+[55.683658] (-) TimerEvent: {}
+[55.784028] (-) TimerEvent: {}
+[55.884364] (-) TimerEvent: {}
+[55.986165] (-) TimerEvent: {}
+[56.086627] (-) TimerEvent: {}
+[56.186981] (-) TimerEvent: {}
+[56.287371] (-) TimerEvent: {}
+[56.387712] (-) TimerEvent: {}
+[56.488121] (-) TimerEvent: {}
+[56.588545] (-) TimerEvent: {}
+[56.688976] (-) TimerEvent: {}
+[56.789382] (-) TimerEvent: {}
+[56.889772] (-) TimerEvent: {}
+[56.990126] (-) TimerEvent: {}
+[57.090454] (-) TimerEvent: {}
+[57.190798] (-) TimerEvent: {}
+[57.291126] (-) TimerEvent: {}
+[57.391482] (-) TimerEvent: {}
+[57.492000] (-) TimerEvent: {}
+[57.592358] (-) TimerEvent: {}
+[57.692696] (-) TimerEvent: {}
+[57.793109] (-) TimerEvent: {}
+[57.893468] (-) TimerEvent: {}
+[57.993796] (-) TimerEvent: {}
+[58.094147] (-) TimerEvent: {}
+[58.194552] (-) TimerEvent: {}
+[58.295014] (-) TimerEvent: {}
+[58.395375] (-) TimerEvent: {}
+[58.495722] (-) TimerEvent: {}
+[58.596079] (-) TimerEvent: {}
+[58.696445] (-) TimerEvent: {}
+[58.796824] (-) TimerEvent: {}
+[58.897201] (-) TimerEvent: {}
+[58.997655] (-) TimerEvent: {}
+[59.098030] (-) TimerEvent: {}
+[59.198358] (-) TimerEvent: {}
+[59.298685] (-) TimerEvent: {}
+[59.399025] (-) TimerEvent: {}
+[59.499350] (-) TimerEvent: {}
+[59.599697] (-) TimerEvent: {}
+[59.700095] (-) TimerEvent: {}
+[59.800642] (-) TimerEvent: {}
+[59.900973] (-) TimerEvent: {}
+[60.001326] (-) TimerEvent: {}
+[60.101705] (-) TimerEvent: {}
+[60.202092] (-) TimerEvent: {}
+[60.302464] (-) TimerEvent: {}
+[60.402844] (-) TimerEvent: {}
+[60.503311] (-) TimerEvent: {}
+[60.603815] (-) TimerEvent: {}
+[60.704197] (-) TimerEvent: {}
+[60.804560] (-) TimerEvent: {}
+[60.904915] (-) TimerEvent: {}
+[61.005331] (-) TimerEvent: {}
+[61.105778] (-) TimerEvent: {}
+[61.206201] (-) TimerEvent: {}
+[61.306603] (-) TimerEvent: {}
+[61.406944] (-) TimerEvent: {}
+[61.507249] (-) TimerEvent: {}
+[61.607617] (-) TimerEvent: {}
+[61.707958] (-) TimerEvent: {}
+[61.808419] (-) TimerEvent: {}
+[61.908933] (-) TimerEvent: {}
+[62.009380] (-) TimerEvent: {}
+[62.109794] (-) TimerEvent: {}
+[62.210183] (-) TimerEvent: {}
+[62.310547] (-) TimerEvent: {}
+[62.410889] (-) TimerEvent: {}
+[62.512492] (-) TimerEvent: {}
+[62.612859] (-) TimerEvent: {}
+[62.713203] (-) TimerEvent: {}
+[62.813612] (-) TimerEvent: {}
+[62.913963] (-) TimerEvent: {}
+[63.014332] (-) TimerEvent: {}
+[63.114684] (-) TimerEvent: {}
+[63.215080] (-) TimerEvent: {}
+[63.315364] (-) TimerEvent: {}
+[63.415722] (-) TimerEvent: {}
+[63.516087] (-) TimerEvent: {}
+[63.616445] (-) TimerEvent: {}
+[63.716787] (-) TimerEvent: {}
+[63.817108] (-) TimerEvent: {}
+[63.917429] (-) TimerEvent: {}
+[64.017786] (-) TimerEvent: {}
+[64.118133] (-) TimerEvent: {}
+[64.218478] (-) TimerEvent: {}
+[64.318822] (-) TimerEvent: {}
+[64.419213] (-) TimerEvent: {}
+[64.505404] (ov_eval_wheel) StdoutLine: {'line': b'[ 25%] \x1b[32m\x1b[1mLinking CXX shared library libov_eval_wheel_lib.so\x1b[0m\n'}
+[64.519298] (-) TimerEvent: {}
+[64.619607] (-) TimerEvent: {}
+[64.719977] (-) TimerEvent: {}
+[64.820356] (-) TimerEvent: {}
+[64.899694] (ov_eval_wheel) StdoutLine: {'line': b'[ 25%] Built target ov_eval_wheel_lib\n'}
+[64.918583] (ov_eval_wheel) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/timing_comparison.dir/src/timing_comparison.cpp.o\x1b[0m\n'}
+[64.919902] (ov_eval_wheel) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/error_singlerun.dir/src/error_singlerun.cpp.o\x1b[0m\n'}
+[64.920335] (ov_eval_wheel) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/error_dataset.dir/src/error_dataset.cpp.o\x1b[0m\n'}
+[64.920460] (-) TimerEvent: {}
+[64.920603] (ov_eval_wheel) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/format_converter.dir/src/format_converter.cpp.o\x1b[0m\n'}
+[64.920711] (ov_eval_wheel) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/timing_flamegraph.dir/src/timing_flamegraph.cpp.o\x1b[0m\n'}
+[64.921048] (ov_eval_wheel) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/timing_histogram.dir/src/timing_histogram.cpp.o\x1b[0m\n'}
+[64.921887] (ov_eval_wheel) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/error_simulation.dir/src/error_simulation.cpp.o\x1b[0m\n'}
+[64.922044] (ov_eval_wheel) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/error_comparison.dir/src/error_comparison.cpp.o\x1b[0m\n'}
+[64.922103] (ov_eval_wheel) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/timing_percentages.dir/src/timing_percentages.cpp.o\x1b[0m\n'}
+[64.927758] (ov_eval_wheel) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/plot_trajectories.dir/src/plot_trajectories.cpp.o\x1b[0m\n'}
+[65.020629] (-) TimerEvent: {}
+[65.121104] (-) TimerEvent: {}
+[65.221444] (-) TimerEvent: {}
+[65.321916] (-) TimerEvent: {}
+[65.422358] (-) TimerEvent: {}
+[65.524372] (-) TimerEvent: {}
+[65.624926] (-) TimerEvent: {}
+[65.725392] (-) TimerEvent: {}
+[65.826479] (-) TimerEvent: {}
+[65.927308] (-) TimerEvent: {}
+[66.027660] (-) TimerEvent: {}
+[66.128002] (-) TimerEvent: {}
+[66.228367] (-) TimerEvent: {}
+[66.330838] (-) TimerEvent: {}
+[66.431286] (-) TimerEvent: {}
+[66.531656] (-) TimerEvent: {}
+[66.632046] (-) TimerEvent: {}
+[66.732514] (-) TimerEvent: {}
+[66.832913] (-) TimerEvent: {}
+[66.933328] (-) TimerEvent: {}
+[67.033668] (-) TimerEvent: {}
+[67.134085] (-) TimerEvent: {}
+[67.234559] (-) TimerEvent: {}
+[67.334947] (-) TimerEvent: {}
+[67.435311] (-) TimerEvent: {}
+[67.535697] (-) TimerEvent: {}
+[67.616633] (ov_eval_wheel) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable format_converter\x1b[0m\n'}
+[67.635812] (-) TimerEvent: {}
+[67.737908] (-) TimerEvent: {}
+[67.817601] (ov_eval_wheel) StdoutLine: {'line': b'[ 66%] Built target format_converter\n'}
+[67.838050] (-) TimerEvent: {}
+[67.938387] (-) TimerEvent: {}
+[68.038805] (-) TimerEvent: {}
+[68.139150] (-) TimerEvent: {}
+[68.239496] (-) TimerEvent: {}
+[68.339863] (-) TimerEvent: {}
+[68.440214] (-) TimerEvent: {}
+[68.540619] (-) TimerEvent: {}
+[68.641042] (-) TimerEvent: {}
+[68.741379] (-) TimerEvent: {}
+[68.841738] (-) TimerEvent: {}
+[68.942054] (-) TimerEvent: {}
+[69.042389] (-) TimerEvent: {}
+[69.142806] (-) TimerEvent: {}
+[69.243219] (-) TimerEvent: {}
+[69.343790] (-) TimerEvent: {}
+[69.399084] (ov_eval_wheel) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX executable timing_histogram\x1b[0m\n'}
+[69.444427] (-) TimerEvent: {}
+[69.544855] (-) TimerEvent: {}
+[69.557156] (ov_eval_wheel) StdoutLine: {'line': b'[ 70%] Built target timing_histogram\n'}
+[69.644981] (-) TimerEvent: {}
+[69.714707] (ov_eval_wheel) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX executable timing_comparison\x1b[0m\n'}
+[69.745105] (-) TimerEvent: {}
+[69.845516] (-) TimerEvent: {}
+[69.858651] (ov_eval_wheel) StdoutLine: {'line': b'[ 74%] Built target timing_comparison\n'}
+[69.916233] (ov_eval_wheel) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX executable timing_flamegraph\x1b[0m\n'}
+[69.945668] (-) TimerEvent: {}
+[70.046138] (-) TimerEvent: {}
+[70.048939] (ov_eval_wheel) StdoutLine: {'line': b'[ 77%] Built target timing_flamegraph\n'}
+[70.146269] (-) TimerEvent: {}
+[70.246677] (-) TimerEvent: {}
+[70.347020] (-) TimerEvent: {}
+[70.447402] (-) TimerEvent: {}
+[70.487449] (ov_eval_wheel) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking CXX executable error_simulation\x1b[0m\n'}
+[70.547515] (-) TimerEvent: {}
+[70.647911] (-) TimerEvent: {}
+[70.659807] (ov_eval_wheel) StdoutLine: {'line': b'[ 81%] Built target error_simulation\n'}
+[70.748048] (-) TimerEvent: {}
+[70.848489] (-) TimerEvent: {}
+[70.878587] (ov_eval_wheel) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking CXX executable timing_percentages\x1b[0m\n'}
+[70.948619] (-) TimerEvent: {}
+[71.016544] (ov_eval_wheel) StdoutLine: {'line': b'[ 85%] Built target timing_percentages\n'}
+[71.048720] (-) TimerEvent: {}
+[71.149018] (-) TimerEvent: {}
+[71.249364] (-) TimerEvent: {}
+[71.349724] (-) TimerEvent: {}
+[71.450061] (-) TimerEvent: {}
+[71.550387] (-) TimerEvent: {}
+[71.650730] (-) TimerEvent: {}
+[71.751019] (-) TimerEvent: {}
+[71.851333] (-) TimerEvent: {}
+[71.951631] (-) TimerEvent: {}
+[72.051925] (-) TimerEvent: {}
+[72.152356] (-) TimerEvent: {}
+[72.252909] (-) TimerEvent: {}
+[72.353342] (-) TimerEvent: {}
+[72.433248] (ov_eval_wheel) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking CXX executable error_singlerun\x1b[0m\n'}
+[72.453430] (-) TimerEvent: {}
+[72.553713] (-) TimerEvent: {}
+[72.607560] (ov_eval_wheel) StdoutLine: {'line': b'[ 88%] Built target error_singlerun\n'}
+[72.653828] (-) TimerEvent: {}
+[72.754152] (-) TimerEvent: {}
+[72.854644] (-) TimerEvent: {}
+[72.911439] (ov_eval_wheel) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking CXX executable plot_trajectories\x1b[0m\n'}
+[72.954781] (-) TimerEvent: {}
+[73.055130] (-) TimerEvent: {}
+[73.077214] (ov_eval_wheel) StdoutLine: {'line': b'[ 92%] Built target plot_trajectories\n'}
+[73.155370] (-) TimerEvent: {}
+[73.255679] (-) TimerEvent: {}
+[73.356164] (-) TimerEvent: {}
+[73.456554] (-) TimerEvent: {}
+[73.556886] (-) TimerEvent: {}
+[73.657207] (-) TimerEvent: {}
+[73.757522] (-) TimerEvent: {}
+[73.857917] (-) TimerEvent: {}
+[73.875564] (ov_eval_wheel) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable error_dataset\x1b[0m\n'}
+[73.958042] (-) TimerEvent: {}
+[74.042909] (ov_eval_wheel) StdoutLine: {'line': b'[ 96%] Built target error_dataset\n'}
+[74.058185] (-) TimerEvent: {}
+[74.158479] (-) TimerEvent: {}
+[74.258803] (-) TimerEvent: {}
+[74.359085] (-) TimerEvent: {}
+[74.459381] (-) TimerEvent: {}
+[74.559665] (-) TimerEvent: {}
+[74.659969] (-) TimerEvent: {}
+[74.760239] (-) TimerEvent: {}
+[74.860529] (-) TimerEvent: {}
+[74.960800] (-) TimerEvent: {}
+[75.061185] (-) TimerEvent: {}
+[75.161574] (-) TimerEvent: {}
+[75.261896] (-) TimerEvent: {}
+[75.362318] (-) TimerEvent: {}
+[75.402408] (ov_eval_wheel) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable error_comparison\x1b[0m\n'}
+[75.462475] (-) TimerEvent: {}
+[75.553491] (ov_eval_wheel) StdoutLine: {'line': b'[100%] Built target error_comparison\n'}
+[75.562565] (-) TimerEvent: {}
+[75.597473] (ov_eval_wheel) CommandEnded: {'returncode': 0}
+[75.611376] (ov_eval_wheel) JobProgress: {'identifier': 'ov_eval_wheel', 'progress': 'install'}
+[75.612841] (ov_eval_wheel) Command: {'cmd': ['/usr/bin/cmake', '--install', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_eval_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[75.623441] (ov_eval_wheel) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[75.623562] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/libov_eval_wheel_lib.so\n'}
+[75.634291] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/libov_eval_wheel_lib.so" to ""\n'}
+[75.634404] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include\n'}
+[75.634583] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/calc\n'}
+[75.634931] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/calc/ResultTrajectory.h\n'}
+[75.635027] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/calc/ResultSimulation.h\n'}
+[75.635098] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/alignment\n'}
+[75.635156] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/alignment/AlignUtils.h\n'}
+[75.635225] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/alignment/AlignTrajectory.h\n'}
+[75.635300] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/utils\n'}
+[75.635354] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/utils/Recorder.h\n'}
+[75.635403] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/utils/Statistics.h\n'}
+[75.635591] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/include/utils/Loader.h\n'}
+[75.635632] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/environment/library_path.sh\n'}
+[75.635670] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/environment/library_path.dsv\n'}
+[75.635692] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/format_converter\n'}
+[75.636233] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/format_converter" to ""\n'}
+[75.636306] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/error_comparison\n'}
+[75.641711] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/error_comparison" to ""\n'}
+[75.641846] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/error_dataset\n'}
+[75.646072] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/error_dataset" to ""\n'}
+[75.646167] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/error_singlerun\n'}
+[75.649712] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/error_singlerun" to ""\n'}
+[75.649799] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/error_simulation\n'}
+[75.653056] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/error_simulation" to ""\n'}
+[75.653093] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/timing_comparison\n'}
+[75.654142] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/timing_comparison" to ""\n'}
+[75.654171] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/timing_flamegraph\n'}
+[75.655307] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/timing_flamegraph" to ""\n'}
+[75.655367] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/timing_histogram\n'}
+[75.656423] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/timing_histogram" to ""\n'}
+[75.656485] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/timing_percentages\n'}
+[75.657800] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/timing_percentages" to ""\n'}
+[75.657832] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/plot_trajectories\n'}
+[75.661948] (ov_eval_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/lib/ov_eval_wheel/plot_trajectories" to ""\n'}
+[75.661979] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ament_index/resource_index/package_run_dependencies/ov_eval_wheel\n'}
+[75.662038] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ament_index/resource_index/parent_prefix_path/ov_eval_wheel\n'}
+[75.662067] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/environment/ament_prefix_path.sh\n'}
+[75.662119] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/environment/ament_prefix_path.dsv\n'}
+[75.662147] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/environment/path.sh\n'}
+[75.662173] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/environment/path.dsv\n'}
+[75.662217] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/local_setup.bash\n'}
+[75.662264] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/local_setup.sh\n'}
+[75.662302] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/local_setup.zsh\n'}
+[75.662343] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/local_setup.dsv\n'}
+[75.662388] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.dsv\n'}
+[75.662416] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ament_index/resource_index/packages/ov_eval_wheel\n'}
+[75.662457] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[75.662508] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[75.662536] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/cmake/ov_eval_wheelConfig.cmake\n'}
+[75.662562] (-) TimerEvent: {}
+[75.662838] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/cmake/ov_eval_wheelConfig-version.cmake\n'}
+[75.662903] (ov_eval_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_eval_wheel/share/ov_eval_wheel/package.xml\n'}
+[75.665223] (ov_eval_wheel) CommandEnded: {'returncode': 0}
+[75.696931] (ov_eval_wheel) JobEnded: {'identifier': 'ov_eval_wheel', 'rc': 0}
+[75.762780] (-) TimerEvent: {}
+[75.863038] (-) TimerEvent: {}
+[75.963286] (-) TimerEvent: {}
+[76.063547] (-) TimerEvent: {}
+[76.163813] (-) TimerEvent: {}
+[76.264063] (-) TimerEvent: {}
+[76.364322] (-) TimerEvent: {}
+[76.464670] (-) TimerEvent: {}
+[76.564886] (-) TimerEvent: {}
+[76.665171] (-) TimerEvent: {}
+[76.765478] (-) TimerEvent: {}
+[76.865732] (-) TimerEvent: {}
+[76.965940] (-) TimerEvent: {}
+[77.066250] (-) TimerEvent: {}
+[77.166461] (-) TimerEvent: {}
+[77.266775] (-) TimerEvent: {}
+[77.367044] (-) TimerEvent: {}
+[77.467289] (-) TimerEvent: {}
+[77.567497] (-) TimerEvent: {}
+[77.667768] (-) TimerEvent: {}
+[77.768030] (-) TimerEvent: {}
+[77.868383] (-) TimerEvent: {}
+[77.968643] (-) TimerEvent: {}
+[78.068870] (-) TimerEvent: {}
+[78.169148] (-) TimerEvent: {}
+[78.269472] (-) TimerEvent: {}
+[78.369724] (-) TimerEvent: {}
+[78.470083] (-) TimerEvent: {}
+[78.570406] (-) TimerEvent: {}
+[78.670749] (-) TimerEvent: {}
+[78.771113] (-) TimerEvent: {}
+[78.871346] (-) TimerEvent: {}
+[78.971600] (-) TimerEvent: {}
+[79.071979] (-) TimerEvent: {}
+[79.172245] (-) TimerEvent: {}
+[79.272474] (-) TimerEvent: {}
+[79.372686] (-) TimerEvent: {}
+[79.473014] (-) TimerEvent: {}
+[79.573242] (-) TimerEvent: {}
+[79.673480] (-) TimerEvent: {}
+[79.773751] (-) TimerEvent: {}
+[79.874082] (-) TimerEvent: {}
+[79.974315] (-) TimerEvent: {}
+[80.074685] (-) TimerEvent: {}
+[80.175022] (-) TimerEvent: {}
+[80.275261] (-) TimerEvent: {}
+[80.375585] (-) TimerEvent: {}
+[80.475856] (-) TimerEvent: {}
+[80.576166] (-) TimerEvent: {}
+[80.676388] (-) TimerEvent: {}
+[80.776663] (-) TimerEvent: {}
+[80.876950] (-) TimerEvent: {}
+[80.977289] (-) TimerEvent: {}
+[81.077516] (-) TimerEvent: {}
+[81.177755] (-) TimerEvent: {}
+[81.278005] (-) TimerEvent: {}
+[81.378291] (-) TimerEvent: {}
+[81.478618] (-) TimerEvent: {}
+[81.578945] (-) TimerEvent: {}
+[81.679270] (-) TimerEvent: {}
+[81.779538] (-) TimerEvent: {}
+[81.879759] (-) TimerEvent: {}
+[81.980029] (-) TimerEvent: {}
+[82.080314] (-) TimerEvent: {}
+[82.180560] (-) TimerEvent: {}
+[82.280837] (-) TimerEvent: {}
+[82.381191] (-) TimerEvent: {}
+[82.481524] (-) TimerEvent: {}
+[82.581755] (-) TimerEvent: {}
+[82.682027] (-) TimerEvent: {}
+[82.782275] (-) TimerEvent: {}
+[82.882515] (-) TimerEvent: {}
+[82.982730] (-) TimerEvent: {}
+[83.083055] (-) TimerEvent: {}
+[83.183376] (-) TimerEvent: {}
+[83.283608] (-) TimerEvent: {}
+[83.383868] (-) TimerEvent: {}
+[83.484239] (-) TimerEvent: {}
+[83.584472] (-) TimerEvent: {}
+[83.684724] (-) TimerEvent: {}
+[83.785063] (-) TimerEvent: {}
+[83.885389] (-) TimerEvent: {}
+[83.985609] (-) TimerEvent: {}
+[84.085888] (-) TimerEvent: {}
+[84.186184] (-) TimerEvent: {}
+[84.286422] (-) TimerEvent: {}
+[84.386745] (-) TimerEvent: {}
+[84.486992] (-) TimerEvent: {}
+[84.587313] (-) TimerEvent: {}
+[84.687642] (-) TimerEvent: {}
+[84.787969] (-) TimerEvent: {}
+[84.888265] (-) TimerEvent: {}
+[84.988666] (-) TimerEvent: {}
+[85.088917] (-) TimerEvent: {}
+[85.189164] (-) TimerEvent: {}
+[85.289461] (-) TimerEvent: {}
+[85.389766] (-) TimerEvent: {}
+[85.490014] (-) TimerEvent: {}
+[85.590340] (-) TimerEvent: {}
+[85.690578] (-) TimerEvent: {}
+[85.790892] (-) TimerEvent: {}
+[85.891221] (-) TimerEvent: {}
+[85.991456] (-) TimerEvent: {}
+[86.091708] (-) TimerEvent: {}
+[86.192026] (-) TimerEvent: {}
+[86.292521] (-) TimerEvent: {}
+[86.393088] (-) TimerEvent: {}
+[86.493455] (-) TimerEvent: {}
+[86.593851] (-) TimerEvent: {}
+[86.694218] (-) TimerEvent: {}
+[86.794557] (-) TimerEvent: {}
+[86.894893] (-) TimerEvent: {}
+[86.995230] (-) TimerEvent: {}
+[87.095449] (-) TimerEvent: {}
+[87.195665] (-) TimerEvent: {}
+[87.296003] (-) TimerEvent: {}
+[87.396225] (-) TimerEvent: {}
+[87.496457] (-) TimerEvent: {}
+[87.596776] (-) TimerEvent: {}
+[87.697016] (-) TimerEvent: {}
+[87.797272] (-) TimerEvent: {}
+[87.897537] (-) TimerEvent: {}
+[87.997801] (-) TimerEvent: {}
+[88.098088] (-) TimerEvent: {}
+[88.198408] (-) TimerEvent: {}
+[88.298727] (-) TimerEvent: {}
+[88.399048] (-) TimerEvent: {}
+[88.499392] (-) TimerEvent: {}
+[88.599606] (-) TimerEvent: {}
+[88.699865] (-) TimerEvent: {}
+[88.800120] (-) TimerEvent: {}
+[88.900375] (-) TimerEvent: {}
+[89.000718] (-) TimerEvent: {}
+[89.101045] (-) TimerEvent: {}
+[89.201385] (-) TimerEvent: {}
+[89.301635] (-) TimerEvent: {}
+[89.401910] (-) TimerEvent: {}
+[89.502171] (-) TimerEvent: {}
+[89.602403] (-) TimerEvent: {}
+[89.702616] (-) TimerEvent: {}
+[89.802858] (-) TimerEvent: {}
+[89.903147] (-) TimerEvent: {}
+[90.003443] (-) TimerEvent: {}
+[90.103648] (-) TimerEvent: {}
+[90.203940] (-) TimerEvent: {}
+[90.304319] (-) TimerEvent: {}
+[90.404580] (-) TimerEvent: {}
+[90.504923] (-) TimerEvent: {}
+[90.605247] (-) TimerEvent: {}
+[90.705468] (-) TimerEvent: {}
+[90.805712] (-) TimerEvent: {}
+[90.905996] (-) TimerEvent: {}
+[91.006381] (-) TimerEvent: {}
+[91.106594] (-) TimerEvent: {}
+[91.206931] (-) TimerEvent: {}
+[91.307253] (-) TimerEvent: {}
+[91.407475] (-) TimerEvent: {}
+[91.507682] (-) TimerEvent: {}
+[91.607904] (-) TimerEvent: {}
+[91.708264] (-) TimerEvent: {}
+[91.808504] (-) TimerEvent: {}
+[91.908848] (-) TimerEvent: {}
+[92.009167] (-) TimerEvent: {}
+[92.109486] (-) TimerEvent: {}
+[92.209706] (-) TimerEvent: {}
+[92.310010] (-) TimerEvent: {}
+[92.410404] (-) TimerEvent: {}
+[92.510627] (-) TimerEvent: {}
+[92.610946] (-) TimerEvent: {}
+[92.711273] (-) TimerEvent: {}
+[92.811607] (-) TimerEvent: {}
+[92.911829] (-) TimerEvent: {}
+[93.012153] (-) TimerEvent: {}
+[93.112526] (-) TimerEvent: {}
+[93.212801] (-) TimerEvent: {}
+[93.313144] (-) TimerEvent: {}
+[93.413439] (-) TimerEvent: {}
+[93.513651] (-) TimerEvent: {}
+[93.613917] (-) TimerEvent: {}
+[93.714150] (-) TimerEvent: {}
+[93.814461] (-) TimerEvent: {}
+[93.914738] (-) TimerEvent: {}
+[94.015061] (-) TimerEvent: {}
+[94.115398] (-) TimerEvent: {}
+[94.215609] (-) TimerEvent: {}
+[94.315847] (-) TimerEvent: {}
+[94.416097] (-) TimerEvent: {}
+[94.516638] (-) TimerEvent: {}
+[94.616887] (-) TimerEvent: {}
+[94.717172] (-) TimerEvent: {}
+[94.817436] (-) TimerEvent: {}
+[94.917645] (-) TimerEvent: {}
+[95.017886] (-) TimerEvent: {}
+[95.118241] (-) TimerEvent: {}
+[95.218473] (-) TimerEvent: {}
+[95.318720] (-) TimerEvent: {}
+[95.418960] (-) TimerEvent: {}
+[95.519335] (-) TimerEvent: {}
+[95.619555] (-) TimerEvent: {}
+[95.719796] (-) TimerEvent: {}
+[95.820079] (-) TimerEvent: {}
+[95.920342] (-) TimerEvent: {}
+[96.021025] (-) TimerEvent: {}
+[96.121323] (-) TimerEvent: {}
+[96.221622] (-) TimerEvent: {}
+[96.321972] (-) TimerEvent: {}
+[96.422231] (-) TimerEvent: {}
+[96.522463] (-) TimerEvent: {}
+[96.622671] (-) TimerEvent: {}
+[96.722916] (-) TimerEvent: {}
+[96.823252] (-) TimerEvent: {}
+[96.923508] (-) TimerEvent: {}
+[97.023779] (-) TimerEvent: {}
+[97.123996] (-) TimerEvent: {}
+[97.224231] (-) TimerEvent: {}
+[97.324436] (-) TimerEvent: {}
+[97.424668] (-) TimerEvent: {}
+[97.524958] (-) TimerEvent: {}
+[97.625345] (-) TimerEvent: {}
+[97.725600] (-) TimerEvent: {}
+[97.825889] (-) TimerEvent: {}
+[97.926226] (-) TimerEvent: {}
+[98.026451] (-) TimerEvent: {}
+[98.126724] (-) TimerEvent: {}
+[98.227156] (-) TimerEvent: {}
+[98.327385] (-) TimerEvent: {}
+[98.427643] (-) TimerEvent: {}
+[98.527930] (-) TimerEvent: {}
+[98.628181] (-) TimerEvent: {}
+[98.728392] (-) TimerEvent: {}
+[98.828611] (-) TimerEvent: {}
+[98.928830] (-) TimerEvent: {}
+[99.029158] (-) TimerEvent: {}
+[99.129468] (-) TimerEvent: {}
+[99.229742] (-) TimerEvent: {}
+[99.330000] (-) TimerEvent: {}
+[99.430265] (-) TimerEvent: {}
+[99.530475] (-) TimerEvent: {}
+[99.630723] (-) TimerEvent: {}
+[99.730940] (-) TimerEvent: {}
+[99.831283] (-) TimerEvent: {}
+[99.931496] (-) TimerEvent: {}
+[100.031718] (-) TimerEvent: {}
+[100.132043] (-) TimerEvent: {}
+[100.232259] (-) TimerEvent: {}
+[100.332476] (-) TimerEvent: {}
+[100.432731] (-) TimerEvent: {}
+[100.532960] (-) TimerEvent: {}
+[100.633254] (-) TimerEvent: {}
+[100.733535] (-) TimerEvent: {}
+[100.833797] (-) TimerEvent: {}
+[100.934050] (-) TimerEvent: {}
+[101.034391] (-) TimerEvent: {}
+[101.134639] (-) TimerEvent: {}
+[101.234840] (-) TimerEvent: {}
+[101.335051] (-) TimerEvent: {}
+[101.435282] (-) TimerEvent: {}
+[101.535507] (-) TimerEvent: {}
+[101.635838] (-) TimerEvent: {}
+[101.736067] (-) TimerEvent: {}
+[101.836453] (-) TimerEvent: {}
+[101.936806] (-) TimerEvent: {}
+[102.037072] (-) TimerEvent: {}
+[102.137334] (-) TimerEvent: {}
+[102.237618] (-) TimerEvent: {}
+[102.270175] (ov_init_wheel) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libov_init_wheel_lib.so\x1b[0m\n'}
+[102.337718] (-) TimerEvent: {}
+[102.437933] (-) TimerEvent: {}
+[102.538255] (-) TimerEvent: {}
+[102.638470] (-) TimerEvent: {}
+[102.738691] (-) TimerEvent: {}
+[102.838968] (-) TimerEvent: {}
+[102.939357] (-) TimerEvent: {}
+[103.039575] (-) TimerEvent: {}
+[103.139813] (-) TimerEvent: {}
+[103.240207] (-) TimerEvent: {}
+[103.340468] (-) TimerEvent: {}
+[103.440804] (-) TimerEvent: {}
+[103.522111] (ov_init_wheel) StdoutLine: {'line': b'[ 62%] Built target ov_init_wheel_lib\n'}
+[103.537263] (ov_init_wheel) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/test_dynamic_init.dir/src/test_dynamic_init.cpp.o\x1b[0m\n'}
+[103.539050] (ov_init_wheel) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/test_simulation.dir/src/test_simulation.cpp.o\x1b[0m\n'}
+[103.539219] (ov_init_wheel) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding CXX object CMakeFiles/test_dynamic_mle.dir/src/test_dynamic_mle.cpp.o\x1b[0m\n'}
+[103.540888] (-) TimerEvent: {}
+[103.641156] (-) TimerEvent: {}
+[103.741435] (-) TimerEvent: {}
+[103.841721] (-) TimerEvent: {}
+[103.941972] (-) TimerEvent: {}
+[104.042222] (-) TimerEvent: {}
+[104.142487] (-) TimerEvent: {}
+[104.242957] (-) TimerEvent: {}
+[104.343318] (-) TimerEvent: {}
+[104.443679] (-) TimerEvent: {}
+[104.543962] (-) TimerEvent: {}
+[104.644258] (-) TimerEvent: {}
+[104.744542] (-) TimerEvent: {}
+[104.844915] (-) TimerEvent: {}
+[104.945172] (-) TimerEvent: {}
+[105.045438] (-) TimerEvent: {}
+[105.145786] (-) TimerEvent: {}
+[105.246149] (-) TimerEvent: {}
+[105.346457] (-) TimerEvent: {}
+[105.446796] (-) TimerEvent: {}
+[105.547074] (-) TimerEvent: {}
+[105.647363] (-) TimerEvent: {}
+[105.747692] (-) TimerEvent: {}
+[105.847993] (-) TimerEvent: {}
+[105.948268] (-) TimerEvent: {}
+[106.048619] (-) TimerEvent: {}
+[106.149052] (-) TimerEvent: {}
+[106.249452] (-) TimerEvent: {}
+[106.349715] (-) TimerEvent: {}
+[106.449976] (-) TimerEvent: {}
+[106.550291] (-) TimerEvent: {}
+[106.650576] (-) TimerEvent: {}
+[106.750885] (-) TimerEvent: {}
+[106.851296] (-) TimerEvent: {}
+[106.951558] (-) TimerEvent: {}
+[107.051823] (-) TimerEvent: {}
+[107.152084] (-) TimerEvent: {}
+[107.252494] (-) TimerEvent: {}
+[107.352813] (-) TimerEvent: {}
+[107.453270] (-) TimerEvent: {}
+[107.553559] (-) TimerEvent: {}
+[107.653860] (-) TimerEvent: {}
+[107.754253] (-) TimerEvent: {}
+[107.854704] (-) TimerEvent: {}
+[107.954976] (-) TimerEvent: {}
+[108.055207] (-) TimerEvent: {}
+[108.155519] (-) TimerEvent: {}
+[108.255896] (-) TimerEvent: {}
+[108.356124] (-) TimerEvent: {}
+[108.456382] (-) TimerEvent: {}
+[108.556601] (-) TimerEvent: {}
+[108.656983] (-) TimerEvent: {}
+[108.757238] (-) TimerEvent: {}
+[108.857575] (-) TimerEvent: {}
+[108.957847] (-) TimerEvent: {}
+[109.058218] (-) TimerEvent: {}
+[109.158450] (-) TimerEvent: {}
+[109.258674] (-) TimerEvent: {}
+[109.358924] (-) TimerEvent: {}
+[109.459148] (-) TimerEvent: {}
+[109.559332] (-) TimerEvent: {}
+[109.659586] (-) TimerEvent: {}
+[109.759821] (-) TimerEvent: {}
+[109.860071] (-) TimerEvent: {}
+[109.960303] (-) TimerEvent: {}
+[110.060715] (-) TimerEvent: {}
+[110.161050] (-) TimerEvent: {}
+[110.261354] (-) TimerEvent: {}
+[110.361757] (-) TimerEvent: {}
+[110.462043] (-) TimerEvent: {}
+[110.562297] (-) TimerEvent: {}
+[110.662564] (-) TimerEvent: {}
+[110.762848] (-) TimerEvent: {}
+[110.863132] (-) TimerEvent: {}
+[110.963412] (-) TimerEvent: {}
+[111.063749] (-) TimerEvent: {}
+[111.164105] (-) TimerEvent: {}
+[111.264511] (-) TimerEvent: {}
+[111.364784] (-) TimerEvent: {}
+[111.465013] (-) TimerEvent: {}
+[111.565363] (-) TimerEvent: {}
+[111.665588] (-) TimerEvent: {}
+[111.765847] (-) TimerEvent: {}
+[111.866172] (-) TimerEvent: {}
+[111.966433] (-) TimerEvent: {}
+[112.066679] (-) TimerEvent: {}
+[112.166934] (-) TimerEvent: {}
+[112.267180] (-) TimerEvent: {}
+[112.367406] (-) TimerEvent: {}
+[112.467624] (-) TimerEvent: {}
+[112.567888] (-) TimerEvent: {}
+[112.668265] (-) TimerEvent: {}
+[112.768547] (-) TimerEvent: {}
+[112.868988] (-) TimerEvent: {}
+[112.969349] (-) TimerEvent: {}
+[113.069605] (-) TimerEvent: {}
+[113.169873] (-) TimerEvent: {}
+[113.270307] (-) TimerEvent: {}
+[113.370586] (-) TimerEvent: {}
+[113.470863] (-) TimerEvent: {}
+[113.571183] (-) TimerEvent: {}
+[113.671459] (-) TimerEvent: {}
+[113.771749] (-) TimerEvent: {}
+[113.872114] (-) TimerEvent: {}
+[113.972391] (-) TimerEvent: {}
+[114.072745] (-) TimerEvent: {}
+[114.173015] (-) TimerEvent: {}
+[114.273439] (-) TimerEvent: {}
+[114.373684] (-) TimerEvent: {}
+[114.473974] (-) TimerEvent: {}
+[114.574357] (-) TimerEvent: {}
+[114.674775] (-) TimerEvent: {}
+[114.775054] (-) TimerEvent: {}
+[114.875300] (-) TimerEvent: {}
+[114.975542] (-) TimerEvent: {}
+[115.013493] (ov_init_wheel) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable test_simulation\x1b[0m\n'}
+[115.075668] (-) TimerEvent: {}
+[115.175895] (-) TimerEvent: {}
+[115.266454] (ov_init_wheel) StdoutLine: {'line': b'[ 87%] Built target test_simulation\n'}
+[115.276083] (-) TimerEvent: {}
+[115.376407] (-) TimerEvent: {}
+[115.477073] (-) TimerEvent: {}
+[115.577337] (-) TimerEvent: {}
+[115.677634] (-) TimerEvent: {}
+[115.777905] (-) TimerEvent: {}
+[115.878246] (-) TimerEvent: {}
+[115.978463] (-) TimerEvent: {}
+[116.078674] (-) TimerEvent: {}
+[116.178898] (-) TimerEvent: {}
+[116.279269] (-) TimerEvent: {}
+[116.381132] (-) TimerEvent: {}
+[116.481441] (-) TimerEvent: {}
+[116.581763] (-) TimerEvent: {}
+[116.682009] (-) TimerEvent: {}
+[116.782263] (-) TimerEvent: {}
+[116.882488] (-) TimerEvent: {}
+[116.982705] (-) TimerEvent: {}
+[117.082978] (-) TimerEvent: {}
+[117.183250] (-) TimerEvent: {}
+[117.283494] (-) TimerEvent: {}
+[117.383824] (-) TimerEvent: {}
+[117.484072] (-) TimerEvent: {}
+[117.584432] (-) TimerEvent: {}
+[117.684728] (-) TimerEvent: {}
+[117.785011] (-) TimerEvent: {}
+[117.885271] (-) TimerEvent: {}
+[117.985519] (-) TimerEvent: {}
+[118.085798] (-) TimerEvent: {}
+[118.186157] (-) TimerEvent: {}
+[118.286479] (-) TimerEvent: {}
+[118.386744] (-) TimerEvent: {}
+[118.487090] (-) TimerEvent: {}
+[118.587442] (-) TimerEvent: {}
+[118.687709] (-) TimerEvent: {}
+[118.787960] (-) TimerEvent: {}
+[118.888198] (-) TimerEvent: {}
+[118.988453] (-) TimerEvent: {}
+[119.088725] (-) TimerEvent: {}
+[119.146901] (ov_init_wheel) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking CXX executable test_dynamic_mle\x1b[0m\n'}
+[119.189125] (-) TimerEvent: {}
+[119.289490] (-) TimerEvent: {}
+[119.389785] (-) TimerEvent: {}
+[119.436169] (ov_init_wheel) StdoutLine: {'line': b'[ 93%] Built target test_dynamic_mle\n'}
+[119.489918] (-) TimerEvent: {}
+[119.590257] (-) TimerEvent: {}
+[119.690505] (-) TimerEvent: {}
+[119.790786] (-) TimerEvent: {}
+[119.891162] (-) TimerEvent: {}
+[119.991658] (-) TimerEvent: {}
+[120.091896] (-) TimerEvent: {}
+[120.192144] (-) TimerEvent: {}
+[120.292375] (-) TimerEvent: {}
+[120.392595] (-) TimerEvent: {}
+[120.492825] (-) TimerEvent: {}
+[120.593032] (-) TimerEvent: {}
+[120.693392] (-) TimerEvent: {}
+[120.793649] (-) TimerEvent: {}
+[120.893884] (-) TimerEvent: {}
+[120.994163] (-) TimerEvent: {}
+[121.094497] (-) TimerEvent: {}
+[121.194704] (-) TimerEvent: {}
+[121.295011] (-) TimerEvent: {}
+[121.395286] (-) TimerEvent: {}
+[121.495505] (-) TimerEvent: {}
+[121.595756] (-) TimerEvent: {}
+[121.696007] (-) TimerEvent: {}
+[121.796243] (-) TimerEvent: {}
+[121.896471] (-) TimerEvent: {}
+[121.996699] (-) TimerEvent: {}
+[122.097015] (-) TimerEvent: {}
+[122.197462] (-) TimerEvent: {}
+[122.297731] (-) TimerEvent: {}
+[122.397950] (-) TimerEvent: {}
+[122.498221] (-) TimerEvent: {}
+[122.598566] (-) TimerEvent: {}
+[122.698835] (-) TimerEvent: {}
+[122.799163] (-) TimerEvent: {}
+[122.899375] (-) TimerEvent: {}
+[122.999651] (-) TimerEvent: {}
+[123.099934] (-) TimerEvent: {}
+[123.200242] (-) TimerEvent: {}
+[123.300593] (-) TimerEvent: {}
+[123.400842] (-) TimerEvent: {}
+[123.501111] (-) TimerEvent: {}
+[123.601476] (-) TimerEvent: {}
+[123.701732] (-) TimerEvent: {}
+[123.802040] (-) TimerEvent: {}
+[123.902321] (-) TimerEvent: {}
+[123.977125] (ov_init_wheel) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable test_dynamic_init\x1b[0m\n'}
+[124.002407] (-) TimerEvent: {}
+[124.102737] (-) TimerEvent: {}
+[124.203006] (-) TimerEvent: {}
+[124.303248] (-) TimerEvent: {}
+[124.317690] (ov_init_wheel) StdoutLine: {'line': b'[100%] Built target test_dynamic_init\n'}
+[124.345400] (ov_init_wheel) CommandEnded: {'returncode': 0}
+[124.346373] (ov_init_wheel) JobProgress: {'identifier': 'ov_init_wheel', 'progress': 'install'}
+[124.346666] (ov_init_wheel) Command: {'cmd': ['/usr/bin/cmake', '--install', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_init_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[124.352755] (ov_init_wheel) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[124.352887] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/libov_init_wheel_lib.so\n'}
+[124.399013] (ov_init_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/libov_init_wheel_lib.so" to ""\n'}
+[124.399166] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include\n'}
+[124.399229] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/dynamic\n'}
+[124.399630] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/dynamic/DynamicInitializer.h\n'}
+[124.399859] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/init\n'}
+[124.399896] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/init/InertialInitializer.h\n'}
+[124.399922] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/init/InertialInitializerOptions.h\n'}
+[124.399944] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/static\n'}
+[124.399967] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/static/StaticInitializer.h\n'}
+[124.399990] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/sim\n'}
+[124.400016] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/sim/SimulatorInit.h\n'}
+[124.400038] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/utils\n'}
+[124.400059] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/utils/helper.h\n'}
+[124.400080] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres\n'}
+[124.400102] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres/Factor_ImageReprojCalib.h\n'}
+[124.400123] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres/Factor_ImuCPIv1.h\n'}
+[124.400150] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres/State_JPLQuatLocal.h\n'}
+[124.400172] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/include/ceres/Factor_GenericPrior.h\n'}
+[124.400193] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/library_path.sh\n'}
+[124.400214] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/library_path.dsv\n'}
+[124.400235] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_simulation\n'}
+[124.403386] (-) TimerEvent: {}
+[124.407188] (ov_init_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_simulation" to ""\n'}
+[124.407308] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_dynamic_mle\n'}
+[124.416439] (ov_init_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_dynamic_mle" to ""\n'}
+[124.416514] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_dynamic_init\n'}
+[124.428872] (ov_init_wheel) StdoutLine: {'line': b'-- Set runtime path of "/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib/ov_init_wheel/test_dynamic_init" to ""\n'}
+[124.428924] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/launch/\n'}
+[124.428976] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/launch//dynamic.launch\n'}
+[124.429051] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/launch//mle.launch\n'}
+[124.429200] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/launch//display.rviz\n'}
+[124.429365] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ament_index/resource_index/package_run_dependencies/ov_init_wheel\n'}
+[124.429405] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ament_index/resource_index/parent_prefix_path/ov_init_wheel\n'}
+[124.429461] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/ament_prefix_path.sh\n'}
+[124.429503] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/ament_prefix_path.dsv\n'}
+[124.429550] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/path.sh\n'}
+[124.429583] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/environment/path.dsv\n'}
+[124.429623] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/local_setup.bash\n'}
+[124.429669] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/local_setup.sh\n'}
+[124.429710] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/local_setup.zsh\n'}
+[124.429738] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/local_setup.dsv\n'}
+[124.429786] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.dsv\n'}
+[124.429817] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ament_index/resource_index/packages/ov_init_wheel\n'}
+[124.429856] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[124.429895] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[124.429933] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake/ov_init_wheelConfig.cmake\n'}
+[124.429978] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake/ov_init_wheelConfig-version.cmake\n'}
+[124.430004] (ov_init_wheel) StdoutLine: {'line': b'-- Installing: /ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/package.xml\n'}
+[124.431633] (ov_init_wheel) CommandEnded: {'returncode': 0}
+[124.444013] (ov_init_wheel) JobEnded: {'identifier': 'ov_init_wheel', 'rc': 0}
+[124.445437] (ov_msckf_wheel) JobStarted: {'identifier': 'ov_msckf_wheel'}
+[124.455800] (ov_msckf_wheel) JobProgress: {'identifier': 'ov_msckf_wheel', 'progress': 'cmake'}
+[124.456471] (ov_msckf_wheel) Command: {'cmd': ['/usr/bin/cmake', '/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf', '-DCMAKE_INSTALL_PREFIX=/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_msckf_wheel'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[124.494862] (ov_msckf_wheel) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[124.503494] (-) TimerEvent: {}
+[124.532055] (ov_msckf_wheel) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[124.537237] (ov_msckf_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[124.586594] (ov_msckf_wheel) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[124.590932] (ov_msckf_wheel) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[124.590993] (ov_msckf_wheel) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[124.591036] (ov_msckf_wheel) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[124.592708] (ov_msckf_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[124.603578] (-) TimerEvent: {}
+[124.649066] (ov_msckf_wheel) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[124.653723] (ov_msckf_wheel) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[124.653881] (ov_msckf_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[124.654037] (ov_msckf_wheel) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[124.676383] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4") \n'}
+[124.703667] (-) TimerEvent: {}
+[124.795704] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem thread date_time \n'}
+[124.798644] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[124.798826] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found required Ceres dependency: Eigen version 3.4.0 in /usr/include/eigen3\n'}
+[124.801895] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found required Ceres dependency: glog\n'}
+[124.801983] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found required Ceres dependency: gflags\n'}
+[124.802122] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found Ceres version: 2.0.0 installed in: /usr with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]\n'}
+[124.802169] (ov_msckf_wheel) StdoutLine: {'line': b'-- OPENCV: 4.5.4 | BOOST: 1.74.0 | CERES: 2.0.0\n'}
+[124.803759] (-) TimerEvent: {}
+[124.904069] (-) TimerEvent: {}
+[124.906621] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[124.964265] (ov_msckf_wheel) StdoutLine: {'line': b'-- ROS *2* version found, building ROS2.cmake\n'}
+[124.966261] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[124.997027] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[124.999876] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[125.004226] (-) TimerEvent: {}
+[125.004847] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[125.011507] (ov_msckf_wheel) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[125.022065] (ov_msckf_wheel) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[125.047647] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[125.049520] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.5 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[125.062140] (ov_msckf_wheel) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[125.104500] (-) TimerEvent: {}
+[125.109415] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.23 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[125.197106] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.23 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[125.203098] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[125.204385] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[125.204541] (-) TimerEvent: {}
+[125.204807] (ov_msckf_wheel) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[125.208118] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[125.218413] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[125.230829] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[125.233286] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found image_transport: 3.1.13 (/opt/ros/humble/share/image_transport/cmake)\n'}
+[125.247867] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found ov_core_wheel: 2.7.0 (/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/share/ov_core_wheel/cmake)\n'}
+[125.248685] (ov_msckf_wheel) StdoutLine: {'line': b'-- Found ov_init_wheel: 2.7.0 (/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/share/ov_init_wheel/cmake)\n'}
+[125.304740] (-) TimerEvent: {}
+[125.314128] (ov_msckf_wheel) StdoutLine: {'line': b'-- Configuring done\n'}
+[125.343270] (ov_msckf_wheel) StdoutLine: {'line': b'-- Generating done\n'}
+[125.351536] (ov_msckf_wheel) StdoutLine: {'line': b'-- Build files have been written to: /ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel\n'}
+[125.359561] (ov_msckf_wheel) CommandEnded: {'returncode': 0}
+[125.359879] (ov_msckf_wheel) JobProgress: {'identifier': 'ov_msckf_wheel', 'progress': 'build'}
+[125.359893] (ov_msckf_wheel) Command: {'cmd': ['/usr/bin/cmake', '--build', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel', '--', '-j20', '-l20'], 'cwd': '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel', 'env': OrderedDict([('HOSTNAME', 'aziz-scofield-Zenbook-UX6404VV-UX6404VV'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel/lib:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel/lib:/ros2_ws/install/ov_msckf_wheel/lib:/ros2_ws/install/ov_init_wheel/lib:/ros2_ws/install/ov_eval_wheel/lib:/ros2_ws/install/ov_core_wheel/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/ros2_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble'), ('PWD', '/ros2_ws/src/OpenVINS-Wheel-MCC/build/ov_msckf_wheel'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_init_wheel:/ros2_ws/src/OpenVINS-Wheel-MCC/install/ov_core_wheel:/ros2_ws/install/ov_msckf_wheel:/ros2_ws/install/ov_init_wheel:/ros2_ws/install/ov_eval_wheel:/ros2_ws/install/ov_data_wheel:/ros2_ws/install/ov_core_wheel:/opt/ros/humble')]), 'shell': False}
+[125.401873] (ov_msckf_wheel) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/state/StateHelper.cpp.o\x1b[0m\n'}
+[125.403476] (ov_msckf_wheel) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/dummy.cpp.o\x1b[0m\n'}
+[125.403593] (ov_msckf_wheel) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/core/VioManager.cpp.o\x1b[0m\n'}
+[125.403697] (ov_msckf_wheel) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/core/VioManagerHelper.cpp.o\x1b[0m\n'}
+[125.403752] (ov_msckf_wheel) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterSLAM.cpp.o\x1b[0m\n'}
+[125.403795] (ov_msckf_wheel) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/ros/ROS2Visualizer.cpp.o\x1b[0m\n'}
+[125.403830] (ov_msckf_wheel) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/sim/Simulator.cpp.o\x1b[0m\n'}
+[125.403866] (ov_msckf_wheel) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/state/Propagator.cpp.o\x1b[0m\n'}
+[125.403902] (ov_msckf_wheel) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/state/State.cpp.o\x1b[0m\n'}
+[125.403937] (ov_msckf_wheel) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterZeroVelocity.cpp.o\x1b[0m\n'}
+[125.403974] (ov_msckf_wheel) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterWheel.cpp.o\x1b[0m\n'}
+[125.404045] (ov_msckf_wheel) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterHelper.cpp.o\x1b[0m\n'}
+[125.404080] (ov_msckf_wheel) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/ros/ROSVisualizerHelper.cpp.o\x1b[0m\n'}
+[125.404112] (ov_msckf_wheel) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/ov_msckf_wheel_lib.dir/src/update/UpdaterMSCKF.cpp.o\x1b[0m\n'}
+[125.404811] (-) TimerEvent: {}
+[125.505049] (-) TimerEvent: {}
+[125.561227] (ov_msckf_wheel) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROSVisualizerHelper.h:37\x1b[m\x1b[K,\n'}
+[125.570982] (ov_msckf_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROSVisualizerHelper.cpp:22\x1b[m\x1b[K:\n'}
+[125.571203] (ov_msckf_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [\x1b[01;35m\x1b[K-Wcpp\x1b[m\x1b[K]\n'}
+[125.571273] (ov_msckf_wheel) StderrLine: {'line': b'   35 | #\x1b[01;35m\x1b[Kwarning\x1b[m\x1b[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead\n'}
+[125.571334] (ov_msckf_wheel) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[125.605163] (-) TimerEvent: {}
+[125.685052] (ov_msckf_wheel) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.h:45\x1b[m\x1b[K,\n'}
+[125.685306] (ov_msckf_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.cpp:22\x1b[m\x1b[K:\n'}
+[125.685382] (ov_msckf_wheel) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/tf2_geometry_msgs/tf2_geometry_msgs/tf2_geometry_msgs.h:35:2:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K#warning This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead [\x1b[01;35m\x1b[K-Wcpp\x1b[m\x1b[K]\n'}
+[125.685428] (ov_msckf_wheel) StderrLine: {'line': b'   35 | #\x1b[01;35m\x1b[Kwarning\x1b[m\x1b[K This header is obsolete, please include tf2_geometry_msgs/tf2_geometry_msgs.hpp instead\n'}
+[125.685471] (ov_msckf_wheel) StderrLine: {'line': b'      |  \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[125.705291] (-) TimerEvent: {}
+[125.805698] (-) TimerEvent: {}
+[125.906089] (-) TimerEvent: {}
+[126.006417] (-) TimerEvent: {}
+[126.107308] (-) TimerEvent: {}
+[126.207793] (-) TimerEvent: {}
+[126.308142] (-) TimerEvent: {}
+[126.408548] (-) TimerEvent: {}
+[126.508921] (-) TimerEvent: {}
+[126.609328] (-) TimerEvent: {}
+[126.709746] (-) TimerEvent: {}
+[126.810165] (-) TimerEvent: {}
+[126.910779] (-) TimerEvent: {}
+[127.011182] (-) TimerEvent: {}
+[127.111525] (-) TimerEvent: {}
+[127.211857] (-) TimerEvent: {}
+[127.312178] (-) TimerEvent: {}
+[127.412576] (-) TimerEvent: {}
+[127.513085] (-) TimerEvent: {}
+[127.600368] (ov_msckf_wheel) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.h:28\x1b[m\x1b[K,\n'}
+[127.600607] (ov_msckf_wheel) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/ros2_ws/src/OpenVINS-Wheel-MCC/ov_msckf/src/ros/ROS2Visualizer.cpp:22\x1b[m\x1b[K:\n'}
+[127.600671] (ov_msckf_wheel) StderrLine: {'line': b"\x1b[01m\x1b[K/opt/ros/humble/include/image_transport/image_transport/image_transport.h:32:89:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K#pragma message: Warning: This header is deprecated. Use 'image_transport.hpp' instead\x1b[m\x1b[K\xe2\x80\x99\n"}
+[127.600723] (ov_msckf_wheel) StderrLine: {'line': b'   32 | #pragma message ("Warning: This header is deprecated. Use \'image_transport.hpp\' instead"\x1b[01;36m\x1b[K)\x1b[m\x1b[K\n'}
+[127.600768] (ov_msckf_wheel) StderrLine: {'line': b'      |                                                                                         \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[127.613216] (-) TimerEvent: {}
+[127.713708] (-) TimerEvent: {}
+[127.814068] (-) TimerEvent: {}
+[127.914369] (-) TimerEvent: {}
+[128.014698] (-) TimerEvent: {}
+[128.115050] (-) TimerEvent: {}
+[128.215361] (-) TimerEvent: {}
+[128.315696] (-) TimerEvent: {}
+[128.416054] (-) TimerEvent: {}
+[128.516377] (-) TimerEvent: {}
+[128.616760] (-) TimerEvent: {}
+[128.717123] (-) TimerEvent: {}
+[128.817487] (-) TimerEvent: {}
+[128.917848] (-) TimerEvent: {}
+[129.019260] (-) TimerEvent: {}
+[129.119714] (-) TimerEvent: {}
+[129.220085] (-) TimerEvent: {}
+[129.320497] (-) TimerEvent: {}
+[129.420817] (-) TimerEvent: {}
+[129.521105] (-) TimerEvent: {}
+[129.621475] (-) TimerEvent: {}
+[129.722137] (-) TimerEvent: {}
+[129.822609] (-) TimerEvent: {}
+[129.923033] (-) TimerEvent: {}
+[130.023463] (-) TimerEvent: {}
+[130.123886] (-) TimerEvent: {}
+[130.224295] (-) TimerEvent: {}
+[130.324705] (-) TimerEvent: {}
+[130.425073] (-) TimerEvent: {}
+[130.525472] (-) TimerEvent: {}
+[130.625909] (-) TimerEvent: {}
+[130.726291] (-) TimerEvent: {}
+[130.826654] (-) TimerEvent: {}
+[130.927014] (-) TimerEvent: {}
+[131.027373] (-) TimerEvent: {}
+[131.127775] (-) TimerEvent: {}
+[131.228194] (-) TimerEvent: {}
+[131.328632] (-) TimerEvent: {}
+[131.429015] (-) TimerEvent: {}
+[131.529364] (-) TimerEvent: {}
+[131.629749] (-) TimerEvent: {}
+[131.730126] (-) TimerEvent: {}
+[131.830497] (-) TimerEvent: {}
+[131.931418] (-) TimerEvent: {}
+[132.031915] (-) TimerEvent: {}
+[132.132293] (-) TimerEvent: {}
+[132.232637] (-) TimerEvent: {}
+[132.333004] (-) TimerEvent: {}
+[132.433363] (-) TimerEvent: {}
+[132.533786] (-) TimerEvent: {}
+[132.634274] (-) TimerEvent: {}
+[132.735016] (-) TimerEvent: {}
+[132.835357] (-) TimerEvent: {}
+[132.935726] (-) TimerEvent: {}
+[133.036129] (-) TimerEvent: {}
+[133.136488] (-) TimerEvent: {}
+[133.237362] (-) TimerEvent: {}
+[133.337741] (-) TimerEvent: {}
+[133.438361] (-) TimerEvent: {}
+[133.538885] (-) TimerEvent: {}
+[133.639322] (-) TimerEvent: {}
+[133.739764] (-) TimerEvent: {}
+[133.840206] (-) TimerEvent: {}
+[133.940593] (-) TimerEvent: {}
+[134.040972] (-) TimerEvent: {}
+[134.141467] (-) TimerEvent: {}
+[134.241828] (-) TimerEvent: {}
+[134.342252] (-) TimerEvent: {}
+[134.443180] (-) TimerEvent: {}
+[134.543713] (-) TimerEvent: {}
+[134.647050] (-) TimerEvent: {}
+[134.762245] (-) TimerEvent: {}
+[134.872920] (-) TimerEvent: {}
+[134.991889] (-) TimerEvent: {}
+[135.112097] (-) TimerEvent: {}
+[135.240382] (-) TimerEvent: {}
+[135.473761] (-) TimerEvent: {}
+[137.934920] (-) TimerEvent: {}
+[138.892532] (-) TimerEvent: {}
+[138.993357] (-) TimerEvent: {}
+[139.093676] (-) TimerEvent: {}
+[139.194034] (-) TimerEvent: {}
+[139.294931] (-) TimerEvent: {}
+[139.395445] (-) TimerEvent: {}
+[139.495891] (-) TimerEvent: {}
+[139.596268] (-) TimerEvent: {}
+[139.696659] (-) TimerEvent: {}
+[139.797054] (-) TimerEvent: {}
+[139.897468] (-) TimerEvent: {}
+[139.997889] (-) TimerEvent: {}
+[140.098365] (-) TimerEvent: {}
+[140.199196] (-) TimerEvent: {}
+[140.299563] (-) TimerEvent: {}
+[140.399987] (-) TimerEvent: {}
+[140.500334] (-) TimerEvent: {}
+[140.600705] (-) TimerEvent: {}
+[140.702571] (-) TimerEvent: {}
+[140.811535] (-) TimerEvent: {}
+[141.092963] (-) TimerEvent: {}
+[142.460292] (-) TimerEvent: {}
+[143.161810] (-) TimerEvent: {}
+[143.262979] (-) TimerEvent: {}
